@@ -1,0 +1,67 @@
+{
+  "accuracy": 0.995,
+  "cv_scores": [
+    0.9875,
+    0.99,
+    1.0,
+    0.9975,
+    0.985
+  ],
+  "cv_mean_accuracy": 0.992,
+  "classes": [
+    "Co-infection",
+    "Malaria",
+    "Other_Febrile_Illness",
+    "Typhoid"
+  ],
+  "feature_importance": [
+    {
+      "feature": "platelet_count",
+      "importance": 0.42846446748199135
+    },
+    {
+      "feature": "abdominal_pain",
+      "importance": 0.3038874920175868
+    },
+    {
+      "feature": "white_blood_cell",
+      "importance": 0.1027778226909383
+    },
+    {
+      "feature": "nausea",
+      "importance": 0.055584256362661934
+    },
+    {
+      "feature": "bilirubin",
+      "importance": 0.03165167209555002
+    },
+    {
+      "feature": "ast_level",
+      "importance": 0.02929155286940734
+    },
+    {
+      "feature": "age",
+      "importance": 0.029061978485084083
+    },
+    {
+      "feature": "fever",
+      "importance": 0.005226795495887906
+    },
+    {
+      "feature": "headache",
+      "importance": 0.004769904388206966
+    },
+    {
+      "feature": "fatigue",
+      "importance": 0.004412776686784552
+    },
+    {
+      "feature": "renal_impairment",
+      "importance": 0.0024563365454091015
+    },
+    {
+      "feature": "pregnancy",
+      "importance": 0.002414944880491657
+    }
+  ]
+}

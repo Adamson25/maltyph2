@@ -1,0 +1,2001 @@
+patient_id,age,gender,fever,headache,fatigue,nausea,abdominal_pain,platelet_count,white_blood_cell,bilirubin,ast_level,pregnancy,renal_impairment,diagnosis,recommended_treatment
+1,52,Female,0,0,1,1,1,265,7728,6.0,73,1,1,Typhoid,Ceftriaxone (safe in pregnancy)
+2,15,Male,1,1,1,1,0,143,2032,0.7,83,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+3,72,Female,1,0,0,0,0,57,12886,7.2,112,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+4,61,Female,1,0,0,0,0,135,6373,2.0,22,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+5,21,Male,1,1,1,1,0,394,5598,4.6,69,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+6,75,Female,1,1,0,1,1,187,4392,5.3,148,0,0,Typhoid,Ciprofloxacin (standard dose)
+7,75,Male,1,1,1,0,1,295,14304,1.6,143,0,0,Typhoid,Ciprofloxacin (standard dose)
+8,24,Female,1,1,1,0,0,70,13063,7.8,70,0,1,Malaria,Artesunate (adjust dose for renal function)
+9,3,Female,1,1,1,0,0,314,8705,4.1,118,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+10,22,Female,1,1,0,1,0,197,8790,0.7,128,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+11,53,Male,1,1,1,0,0,233,4677,7.5,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+12,2,Female,1,0,1,1,1,276,3401,4.8,152,0,0,Typhoid,Azithromycin (pediatric dose)
+13,30,Female,1,1,1,1,1,341,2817,5.7,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+14,38,Female,1,1,1,0,1,85,8203,4.3,37,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+15,2,Male,1,1,0,1,1,295,11852,6.7,158,0,0,Typhoid,Azithromycin (pediatric dose)
+16,64,Male,0,1,1,0,1,122,6562,0.6,115,0,0,Typhoid,Ciprofloxacin (standard dose)
+17,60,Female,1,1,1,1,0,199,6723,2.4,158,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+18,21,Male,1,1,1,0,0,50,4438,3.9,70,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+19,33,Female,1,1,1,1,0,118,13175,0.9,122,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+20,76,Female,1,0,1,1,0,342,8828,5.7,109,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+21,58,Female,1,1,0,0,1,279,3210,3.3,20,0,0,Typhoid,Ciprofloxacin (standard dose)
+22,22,Female,0,1,1,0,0,260,8641,2.4,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+23,49,Female,1,1,1,0,0,121,2599,0.3,143,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+24,59,Female,1,0,1,0,0,145,7480,5.8,65,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+25,42,Female,1,1,1,1,1,133,3846,6.7,120,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+26,60,Male,1,1,1,1,0,277,12047,3.3,103,0,0,Typhoid,Ciprofloxacin (standard dose)
+27,15,Male,1,1,1,0,1,348,8592,4.6,141,0,0,Typhoid,Ciprofloxacin (standard dose)
+28,62,Male,1,1,0,1,1,285,9861,2.1,60,0,0,Typhoid,Ciprofloxacin (standard dose)
+29,62,Male,1,1,1,1,0,342,3887,5.1,135,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+30,47,Male,1,1,1,1,0,271,2679,0.4,163,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+31,62,Male,1,1,1,0,1,272,5252,4.1,113,0,0,Typhoid,Ciprofloxacin (standard dose)
+32,51,Male,1,1,1,0,0,330,3835,5.3,180,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+33,55,Female,1,0,1,0,1,270,14222,7.4,83,0,0,Typhoid,Ciprofloxacin (standard dose)
+34,64,Female,0,1,1,1,0,265,4177,3.2,77,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+35,3,Female,1,1,1,0,0,280,10142,6.2,64,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+36,51,Female,1,1,1,0,1,218,2148,4.9,26,0,0,Typhoid,Ciprofloxacin (standard dose)
+37,7,Male,1,0,1,0,1,378,3495,7.4,83,0,0,Typhoid,Azithromycin (pediatric dose)
+38,21,Male,1,1,1,1,1,91,3744,3.4,87,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+39,73,Female,1,0,1,0,1,307,3646,2.8,58,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+40,39,Female,1,0,0,0,1,245,4995,7.1,66,0,0,Typhoid,Ciprofloxacin (standard dose)
+41,18,Male,1,1,1,0,1,145,8643,0.7,23,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+42,4,Female,1,1,1,0,1,366,11864,1.4,132,0,0,Typhoid,Azithromycin (pediatric dose)
+43,60,Female,0,1,0,1,0,63,12131,0.9,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+44,14,Female,1,1,1,0,0,162,9378,6.8,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+45,9,Female,1,0,1,0,1,126,10849,0.4,117,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+46,53,Male,1,1,1,1,0,326,5667,6.9,51,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+47,2,Female,1,1,1,0,0,369,11245,3.8,66,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+48,60,Female,1,0,0,0,0,209,14263,0.3,113,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+49,71,Male,1,1,1,1,0,362,2576,3.4,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+50,44,Male,1,1,1,0,0,168,13287,1.7,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+51,8,Female,1,1,1,0,0,210,13223,5.1,148,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+52,47,Male,1,1,1,0,1,357,6779,5.5,115,0,0,Typhoid,Ciprofloxacin (standard dose)
+53,35,Female,1,1,1,0,0,195,10187,4.1,142,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+54,78,Female,1,1,1,1,0,212,4972,0.6,62,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+55,36,Male,1,1,1,1,0,228,9756,5.4,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+56,50,Female,1,0,1,1,0,138,5948,6.8,25,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+57,4,Female,1,1,1,0,0,272,8544,5.8,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+58,2,Female,1,1,0,0,1,315,4045,6.7,19,0,0,Typhoid,Azithromycin (pediatric dose)
+59,6,Female,1,1,0,1,0,288,14128,1.8,20,0,0,Typhoid,Azithromycin (pediatric dose)
+60,54,Male,1,1,1,1,1,357,13140,7.1,131,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+61,4,Male,1,1,1,0,0,83,3627,2.8,163,0,1,Malaria,Artesunate (adjust dose for renal function)
+62,54,Female,1,1,1,0,0,216,3488,0.4,56,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+63,63,Male,1,0,0,0,0,174,14337,6.8,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+64,18,Female,1,1,0,0,0,273,14390,7.6,169,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+65,44,Female,1,1,1,0,1,199,14655,5.3,17,0,0,Typhoid,Ciprofloxacin (standard dose)
+66,34,Female,1,0,1,0,1,238,11127,2.1,74,0,0,Typhoid,Ciprofloxacin (standard dose)
+67,74,Female,0,1,1,1,1,92,5563,2.2,107,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+68,62,Female,1,1,1,1,0,78,13821,3.9,63,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+69,14,Male,1,1,1,0,0,169,11906,7.2,48,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+70,48,Female,1,0,1,0,0,386,3802,1.5,51,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+71,15,Male,1,0,1,1,1,80,11612,6.7,56,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+72,72,Male,0,1,1,0,0,230,5591,2.5,15,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+73,78,Female,1,0,1,1,1,211,5520,6.5,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+74,62,Female,1,1,1,0,0,177,7896,7.4,117,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+75,40,Female,0,1,0,1,0,304,9643,3.6,156,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+76,53,Female,1,0,1,0,0,343,9041,3.1,124,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+77,24,Female,1,0,1,0,0,303,5311,6.5,160,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+78,26,Male,1,1,1,0,1,179,4305,4.4,48,0,0,Typhoid,Ciprofloxacin (standard dose)
+79,60,Female,1,1,0,0,0,61,9875,5.6,15,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+80,41,Female,1,1,1,0,1,84,12187,5.1,67,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+81,29,Male,1,1,1,1,0,247,3967,1.5,36,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+82,15,Male,0,1,1,0,1,297,10009,6.8,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+83,45,Female,1,1,1,0,0,159,13906,1.8,192,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+84,65,Male,1,1,1,1,1,377,14227,7.5,30,0,0,Typhoid,Ciprofloxacin (standard dose)
+85,71,Female,1,1,1,1,1,294,14677,2.2,170,0,0,Typhoid,Ciprofloxacin (standard dose)
+86,9,Male,1,1,1,1,1,299,7462,6.0,133,0,0,Typhoid,Azithromycin (pediatric dose)
+87,1,Male,1,1,1,1,0,366,8897,2.5,100,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+88,8,Female,1,0,1,0,1,212,5458,2.7,56,0,0,Typhoid,Azithromycin (pediatric dose)
+89,63,Male,1,1,1,1,0,97,10585,2.7,85,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+90,11,Male,1,0,1,1,0,120,6778,6.1,131,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+91,8,Male,1,0,1,1,0,183,5730,4.6,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+92,35,Male,1,1,1,0,0,288,6365,7.1,34,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+93,35,Male,0,1,1,0,1,117,14436,2.7,122,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+94,33,Male,1,1,1,0,0,327,9547,5.6,144,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+95,5,Female,1,1,1,1,0,81,2027,6.1,21,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+96,41,Female,1,1,1,1,1,172,5491,1.5,191,0,0,Typhoid,Ciprofloxacin (standard dose)
+97,28,Male,1,0,1,1,0,71,8423,3.4,23,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+98,7,Female,0,1,1,0,1,204,7301,4.0,41,0,0,Typhoid,Azithromycin (pediatric dose)
+99,73,Female,1,1,1,1,0,159,14453,3.0,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+100,72,Female,1,1,0,1,0,320,8160,2.8,99,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+101,12,Male,1,1,1,0,0,349,3173,5.6,74,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+102,34,Female,1,0,1,1,1,164,2338,2.0,126,0,0,Typhoid,Ciprofloxacin (standard dose)
+103,33,Male,1,1,1,0,1,269,11260,5.8,100,0,0,Typhoid,Ciprofloxacin (standard dose)
+104,48,Female,0,1,1,1,1,279,2841,7.5,191,0,0,Typhoid,Ciprofloxacin (standard dose)
+105,23,Male,1,1,1,1,0,301,14476,4.7,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+106,62,Male,1,1,0,1,0,298,14938,5.0,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+107,37,Female,1,1,1,1,0,58,2293,0.8,97,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+108,44,Female,1,1,1,1,0,83,12049,7.0,118,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+109,35,Male,0,1,1,0,0,277,11514,2.5,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+110,65,Female,1,1,1,0,1,122,8558,5.0,34,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+111,47,Female,1,0,0,1,0,350,3647,7.8,140,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+112,78,Female,1,0,1,0,0,261,6898,4.9,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+113,3,Male,1,1,1,0,1,121,13812,5.9,174,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+114,1,Male,1,0,1,1,1,107,6526,3.7,65,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+115,5,Female,1,0,0,1,0,269,7614,0.8,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+116,14,Female,0,1,1,0,0,324,13286,6.4,184,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+117,27,Female,1,1,0,0,0,298,13683,0.6,77,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+118,9,Male,1,1,1,0,0,65,13687,5.7,103,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+119,79,Male,1,0,1,0,1,124,14774,0.5,145,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+120,15,Female,1,0,1,0,0,155,5801,6.9,103,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+121,42,Female,1,0,1,1,1,185,10280,1.5,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+122,77,Female,0,1,1,0,1,123,9376,4.3,90,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+123,51,Female,1,1,1,0,1,303,14558,4.9,40,0,0,Typhoid,Ciprofloxacin (standard dose)
+124,63,Female,1,1,0,0,0,67,12148,3.8,190,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+125,52,Female,1,0,1,1,0,92,2899,2.9,122,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+126,4,Male,1,1,1,0,1,99,5477,3.9,22,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+127,23,Female,1,1,0,0,0,52,3744,2.7,147,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+128,15,Male,1,1,1,0,0,281,14565,3.7,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+129,43,Female,0,1,1,1,0,268,8096,3.1,56,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+130,29,Female,1,1,0,1,0,108,4253,4.7,133,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+131,36,Male,1,0,0,0,1,333,13853,2.1,183,0,0,Typhoid,Ciprofloxacin (standard dose)
+132,13,Male,1,0,1,0,0,351,13152,7.9,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+133,32,Male,1,1,1,0,0,113,3633,4.2,161,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+134,71,Male,1,0,1,1,0,119,9001,1.8,190,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+135,59,Female,1,0,1,1,0,352,9020,4.0,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+136,28,Male,1,0,1,0,1,191,11053,7.0,197,0,0,Typhoid,Ciprofloxacin (standard dose)
+137,66,Female,1,0,0,0,1,251,10149,0.5,134,0,1,Typhoid,Ciprofloxacin (standard dose)
+138,42,Male,1,1,1,0,0,256,6701,5.5,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+139,45,Female,1,1,1,0,0,270,8735,4.5,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+140,62,Female,1,1,1,1,0,295,3013,1.6,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+141,57,Female,1,1,1,0,1,130,5299,6.6,178,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+142,6,Female,1,1,1,0,0,300,3506,3.1,160,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+143,28,Female,1,1,0,0,1,100,13397,2.6,88,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+144,28,Female,1,1,0,1,0,334,6803,6.7,110,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+145,44,Male,1,1,1,1,1,395,2977,5.2,32,0,0,Typhoid,Ciprofloxacin (standard dose)
+146,30,Female,1,0,1,0,0,253,13653,7.2,154,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+147,62,Male,1,1,1,0,1,74,3817,5.2,129,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+148,75,Male,1,1,1,0,0,90,13876,6.0,86,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+149,62,Female,0,1,1,0,1,118,14250,6.7,60,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+150,1,Male,1,1,1,0,0,53,12826,0.7,197,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+151,27,Female,0,1,0,1,0,289,6901,6.3,52,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+152,62,Male,1,1,0,1,1,80,13858,5.0,144,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+153,77,Female,1,0,1,1,0,166,11140,0.8,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+154,3,Male,1,1,1,0,1,244,8798,4.2,122,0,0,Typhoid,Azithromycin (pediatric dose)
+155,70,Female,1,1,1,1,1,139,2473,0.9,147,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+156,72,Female,1,1,1,1,0,227,2567,6.0,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+157,27,Female,1,0,1,0,0,194,13624,4.5,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+158,9,Female,1,1,1,0,0,251,14215,7.6,85,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+159,62,Male,1,1,1,0,0,371,9966,1.7,53,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+160,37,Female,0,0,0,0,0,393,4258,5.0,56,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+161,51,Male,1,1,1,0,1,252,10120,1.9,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+162,44,Male,1,0,1,1,0,73,13336,5.0,104,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+163,24,Male,1,1,0,0,0,154,6310,5.9,188,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+164,79,Female,1,1,1,1,0,324,3982,5.9,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+165,59,Male,1,1,1,0,0,371,3096,6.6,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+166,32,Male,0,0,1,1,0,109,8610,6.9,150,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+167,52,Male,1,1,1,0,1,64,5570,0.9,110,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+168,62,Female,1,0,1,1,1,134,8497,2.9,161,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+169,58,Female,1,0,0,0,0,246,13582,5.6,46,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+170,52,Male,0,0,1,0,1,284,12864,4.1,140,0,0,Typhoid,Ciprofloxacin (standard dose)
+171,12,Female,1,0,1,1,0,393,5646,1.8,161,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+172,39,Female,1,1,1,0,1,312,4419,4.6,38,0,0,Typhoid,Ciprofloxacin (standard dose)
+173,2,Male,1,0,1,1,1,55,6279,3.4,38,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+174,3,Male,1,1,1,1,1,338,13540,3.3,198,0,0,Typhoid,Azithromycin (pediatric dose)
+175,56,Female,1,1,1,0,0,107,2673,6.5,134,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+176,59,Male,1,1,1,0,0,194,4802,3.4,32,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+177,2,Female,1,1,1,1,0,91,9312,0.5,154,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+178,2,Female,1,1,1,0,1,399,4369,0.7,55,0,0,Typhoid,Azithromycin (pediatric dose)
+179,54,Female,1,1,1,1,0,249,6530,6.9,101,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+180,1,Female,1,0,1,1,1,223,3066,7.7,190,0,0,Typhoid,Azithromycin (pediatric dose)
+181,19,Female,1,1,1,0,0,384,7432,5.6,96,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+182,2,Female,1,0,1,0,1,144,10073,3.1,158,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+183,53,Male,1,0,1,1,0,266,2687,7.5,165,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+184,44,Male,1,0,1,0,0,160,2068,5.4,181,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+185,32,Female,1,1,1,0,0,229,12295,6.8,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+186,70,Female,0,0,1,0,0,212,8774,6.2,38,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+187,32,Female,1,1,1,1,0,168,2419,3.2,75,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+188,68,Male,1,0,0,0,1,374,14190,4.0,69,0,1,Typhoid,Ciprofloxacin (standard dose)
+189,55,Female,1,1,1,0,0,277,12789,1.7,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+190,75,Male,1,0,0,1,0,194,14530,2.5,182,0,0,Typhoid,Ciprofloxacin (standard dose)
+191,56,Female,1,0,0,0,1,357,8891,6.3,133,0,0,Typhoid,Ciprofloxacin (standard dose)
+192,17,Female,1,1,1,0,0,191,7593,7.2,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+193,38,Male,1,0,1,1,1,171,12316,5.9,88,0,0,Typhoid,Ciprofloxacin (standard dose)
+194,24,Male,1,1,1,1,1,334,8104,3.9,143,0,0,Typhoid,Ciprofloxacin (standard dose)
+195,69,Female,1,1,1,1,0,275,5892,1.0,99,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+196,70,Female,1,0,1,0,0,306,2439,0.7,167,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+197,11,Female,1,1,1,1,0,334,11478,3.2,110,0,0,Typhoid,Azithromycin (pediatric dose)
+198,16,Male,1,0,1,0,1,214,3208,3.9,67,0,0,Typhoid,Ciprofloxacin (standard dose)
+199,73,Male,1,1,1,0,0,270,11270,5.0,188,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+200,59,Male,1,0,1,0,1,118,4563,0.3,124,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+201,70,Male,1,1,0,0,1,358,9466,7.9,74,0,0,Typhoid,Ciprofloxacin (standard dose)
+202,3,Male,1,0,0,1,0,273,13815,3.1,65,0,0,Typhoid,Azithromycin (pediatric dose)
+203,20,Male,1,1,1,0,1,173,3253,6.8,135,0,0,Typhoid,Ciprofloxacin (standard dose)
+204,59,Female,1,1,1,1,1,393,13549,4.4,87,0,0,Typhoid,Ciprofloxacin (standard dose)
+205,36,Female,1,1,0,1,0,388,5209,1.3,190,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+206,19,Male,1,1,1,1,1,61,5549,6.4,182,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+207,67,Female,0,1,1,0,1,101,2614,5.8,21,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+208,19,Female,0,1,1,1,0,178,5078,4.4,89,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+209,20,Male,1,0,1,0,0,184,12915,4.3,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+210,71,Female,1,0,1,0,0,194,5490,1.0,157,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+211,52,Male,1,0,1,1,0,176,5543,5.4,84,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+212,33,Male,1,1,1,0,1,275,10102,7.3,70,0,0,Typhoid,Ciprofloxacin (standard dose)
+213,40,Female,1,1,1,0,0,120,14707,1.0,152,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+214,39,Male,1,1,1,1,1,322,3900,2.3,188,0,0,Typhoid,Ciprofloxacin (standard dose)
+215,1,Male,1,0,1,0,0,236,14563,7.2,94,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+216,11,Male,1,1,0,1,0,52,7680,2.5,123,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+217,57,Male,0,0,1,0,1,334,8751,5.3,199,0,1,Typhoid,Ciprofloxacin (standard dose)
+218,50,Male,1,1,1,0,1,71,7862,4.4,49,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+219,23,Male,0,1,1,0,0,215,3712,4.9,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+220,31,Male,1,1,1,0,0,359,4329,3.5,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+221,42,Male,1,1,0,0,0,295,13811,2.6,17,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+222,7,Female,1,1,1,1,0,283,3194,0.7,80,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+223,16,Female,1,0,1,1,0,374,8781,6.0,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+224,60,Female,1,1,1,1,0,207,10162,6.0,66,0,0,Typhoid,Ciprofloxacin (standard dose)
+225,2,Male,1,0,0,0,1,200,6906,5.5,107,0,0,Typhoid,Azithromycin (pediatric dose)
+226,1,Male,1,1,1,1,0,262,3378,5.3,195,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+227,48,Female,0,1,1,1,1,267,11504,2.2,196,0,1,Typhoid,Ciprofloxacin (standard dose)
+228,12,Female,1,0,0,1,1,295,13107,0.5,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+229,69,Female,1,0,1,0,0,352,2749,6.5,17,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+230,37,Male,1,1,1,1,1,325,7292,4.1,157,0,0,Typhoid,Ciprofloxacin (standard dose)
+231,32,Female,1,1,0,1,0,200,2300,2.7,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+232,9,Female,1,1,0,0,1,245,6695,1.1,48,0,0,Typhoid,Azithromycin (pediatric dose)
+233,19,Male,1,0,0,1,0,70,14174,0.8,64,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+234,48,Female,1,0,1,0,0,306,6624,3.0,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+235,3,Male,1,1,0,1,1,66,5837,6.5,87,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+236,20,Male,1,1,1,1,0,100,2277,7.4,17,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+237,24,Male,1,0,1,1,1,319,14950,7.2,16,0,0,Typhoid,Ciprofloxacin (standard dose)
+238,54,Female,1,1,1,0,1,364,12750,7.4,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+239,33,Female,1,0,0,0,0,132,5917,7.3,30,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+240,24,Male,1,1,1,1,0,355,9307,4.4,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+241,75,Female,1,1,1,0,0,173,4161,2.0,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+242,72,Female,1,1,1,0,1,339,14867,6.4,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+243,36,Female,1,1,1,1,1,311,3389,1.9,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+244,38,Female,1,1,0,0,0,98,10882,2.4,54,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+245,25,Male,1,0,1,0,0,55,6732,2.1,66,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+246,18,Female,1,0,1,0,1,166,5468,4.3,30,0,0,Typhoid,Ciprofloxacin (standard dose)
+247,66,Male,0,1,1,0,0,167,12040,2.8,150,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+248,54,Male,0,1,1,1,1,312,8141,1.5,101,0,0,Typhoid,Ciprofloxacin (standard dose)
+249,35,Female,1,1,1,1,1,178,7969,3.8,74,0,1,Typhoid,Ciprofloxacin (standard dose)
+250,61,Male,1,1,0,1,1,220,5816,7.0,178,0,0,Typhoid,Ciprofloxacin (standard dose)
+251,41,Female,1,1,1,1,0,76,11131,4.7,17,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+252,33,Female,1,0,1,1,0,248,7037,7.1,29,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+253,68,Male,1,1,0,1,0,363,13374,1.8,116,0,0,Typhoid,Ciprofloxacin (standard dose)
+254,33,Male,1,1,1,0,0,394,7994,1.6,37,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+255,14,Male,1,1,1,1,1,146,13501,4.7,145,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+256,21,Male,1,1,1,0,0,66,12242,3.9,172,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+257,48,Female,1,0,0,1,1,222,11938,5.4,187,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+258,20,Female,1,1,1,1,0,150,4451,6.4,31,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+259,8,Female,1,1,1,0,0,235,2024,6.1,128,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+260,7,Male,1,1,1,1,0,233,7962,7.6,72,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+261,67,Male,1,0,0,0,1,264,4556,3.4,124,0,0,Typhoid,Ciprofloxacin (standard dose)
+262,17,Male,1,0,1,1,0,300,9632,1.9,199,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+263,33,Female,1,0,1,0,0,265,2060,4.5,149,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+264,48,Male,1,0,1,1,1,78,9675,1.2,181,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+265,76,Female,1,1,1,0,0,151,2122,2.5,92,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+266,59,Male,1,1,0,0,0,172,7616,1.9,198,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+267,22,Female,1,1,0,0,0,103,12294,3.4,157,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+268,30,Female,1,1,1,0,0,332,3186,1.2,58,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+269,38,Male,1,1,1,0,1,151,7158,0.5,26,0,0,Typhoid,Ciprofloxacin (standard dose)
+270,51,Male,1,0,1,1,0,166,9864,5.4,22,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+271,54,Female,1,1,1,0,0,153,11922,5.0,94,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+272,8,Female,1,1,1,0,0,94,14833,5.8,55,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+273,27,Male,0,0,1,0,1,163,6089,5.4,176,0,0,Typhoid,Ciprofloxacin (standard dose)
+274,27,Male,0,0,1,1,0,392,4472,1.2,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+275,21,Female,1,1,1,1,1,80,13157,2.5,43,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+276,30,Male,1,1,1,1,0,213,12469,1.3,30,0,0,Typhoid,Ciprofloxacin (standard dose)
+277,28,Female,1,1,1,1,0,238,14279,6.8,147,0,0,Typhoid,Ciprofloxacin (standard dose)
+278,64,Female,1,0,0,0,1,342,9450,6.1,19,0,0,Typhoid,Ciprofloxacin (standard dose)
+279,69,Male,1,1,1,0,0,244,4964,1.9,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+280,61,Male,1,1,1,0,1,341,10104,2.9,131,0,0,Typhoid,Ciprofloxacin (standard dose)
+281,48,Male,1,0,1,1,0,310,3310,7.7,192,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+282,19,Male,1,1,1,1,1,256,10346,4.9,19,0,0,Typhoid,Ciprofloxacin (standard dose)
+283,4,Male,1,0,1,0,0,101,4212,6.5,155,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+284,35,Female,1,1,1,0,1,98,13445,2.3,63,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+285,64,Female,1,0,1,0,0,55,11454,1.9,103,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+286,49,Male,1,0,1,0,0,273,8792,6.3,64,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+287,17,Male,1,0,0,1,0,72,11554,5.6,28,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+288,44,Male,1,0,1,0,0,194,11129,5.5,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+289,30,Female,0,1,1,1,0,159,10703,4.6,60,0,0,Typhoid,Ciprofloxacin (standard dose)
+290,46,Male,1,0,1,0,0,261,10378,4.6,96,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+291,6,Male,1,1,0,1,0,349,3845,6.0,140,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+292,37,Female,0,0,0,1,1,90,9660,2.4,98,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+293,24,Female,1,1,1,1,1,221,3702,3.0,48,0,0,Typhoid,Ciprofloxacin (standard dose)
+294,46,Male,1,1,1,1,1,235,2390,7.0,85,0,0,Typhoid,Ciprofloxacin (standard dose)
+295,53,Male,0,0,0,1,0,263,2654,2.7,189,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+296,60,Male,1,1,1,1,0,355,7835,4.5,74,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+297,63,Female,1,0,1,1,0,101,6271,5.7,88,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+298,32,Male,1,1,1,1,1,119,13013,8.0,95,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+299,33,Male,1,1,1,1,0,245,10955,3.7,153,0,0,Typhoid,Ciprofloxacin (standard dose)
+300,67,Male,1,1,1,1,0,200,5400,3.6,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+301,18,Female,0,1,1,1,1,158,7319,6.8,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+302,25,Female,1,1,1,1,0,167,14998,6.5,109,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+303,54,Male,1,0,1,0,1,144,13459,5.9,192,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+304,58,Male,1,0,1,0,1,305,8732,3.9,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+305,67,Female,1,1,0,0,0,93,8674,2.8,183,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+306,46,Female,1,1,1,1,0,116,3085,5.0,74,0,1,Malaria,Artesunate (adjust dose for renal function)
+307,24,Female,1,1,1,1,0,205,7446,7.0,127,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+308,32,Female,1,1,1,0,1,372,12121,7.1,95,0,1,Typhoid,Ciprofloxacin (standard dose)
+309,47,Female,1,1,1,1,0,255,6376,1.1,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+310,23,Female,1,1,1,1,1,323,3963,3.6,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+311,66,Female,1,1,0,0,0,204,11977,3.9,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+312,27,Female,1,1,1,1,0,228,12466,7.8,33,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+313,2,Female,1,1,1,1,0,109,12878,5.5,71,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+314,17,Male,1,0,1,0,1,123,7177,3.4,29,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+315,33,Male,1,0,0,1,0,98,13160,0.5,55,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+316,9,Male,1,1,1,1,1,320,6572,4.7,74,0,0,Typhoid,Azithromycin (pediatric dose)
+317,43,Female,1,0,1,0,0,122,9543,1.0,123,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+318,48,Male,1,1,1,0,0,245,10907,6.7,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+319,39,Female,1,1,1,1,1,228,2242,6.1,36,0,1,Typhoid,Ciprofloxacin (standard dose)
+320,42,Female,1,1,1,0,1,97,8510,3.8,185,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+321,26,Male,1,1,0,0,0,121,5915,3.6,174,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+322,50,Female,0,1,1,0,0,162,11715,7.2,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+323,25,Male,1,1,0,1,1,294,2837,2.5,180,0,0,Typhoid,Ciprofloxacin (standard dose)
+324,24,Male,1,1,1,1,0,358,5323,2.2,40,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+325,13,Male,1,1,1,1,0,208,4953,7.5,147,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+326,60,Female,1,1,1,0,1,323,11537,6.5,139,0,0,Typhoid,Ciprofloxacin (standard dose)
+327,7,Male,1,1,1,1,0,317,12615,6.6,191,0,0,Typhoid,Azithromycin (pediatric dose)
+328,57,Female,1,1,1,0,0,353,12220,1.8,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+329,36,Male,0,1,1,0,0,79,3432,1.4,147,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+330,45,Male,1,1,1,0,1,146,8854,0.5,85,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+331,20,Male,1,1,1,0,1,300,9655,2.1,190,0,0,Typhoid,Ciprofloxacin (standard dose)
+332,65,Female,1,1,1,1,0,56,10431,6.3,32,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+333,8,Female,1,1,0,1,0,141,10330,2.1,109,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+334,16,Female,1,1,1,0,0,162,13385,5.9,148,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+335,14,Male,1,1,1,1,1,308,10611,2.2,80,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+336,76,Male,1,1,0,1,0,156,2303,3.3,141,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+337,15,Female,1,1,1,1,1,112,4162,7.9,56,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+338,66,Female,1,1,1,0,0,320,8486,2.2,131,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+339,32,Female,1,1,0,1,1,248,12218,3.2,194,0,0,Typhoid,Ciprofloxacin (standard dose)
+340,63,Female,1,1,1,0,0,396,6102,2.6,25,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+341,51,Female,1,0,1,1,1,386,8874,1.1,40,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+342,25,Female,1,1,1,0,0,195,12418,4.1,163,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+343,58,Male,1,1,0,1,0,110,3168,3.2,182,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+344,63,Female,1,1,1,0,1,169,2415,5.7,70,0,0,Typhoid,Ciprofloxacin (standard dose)
+345,62,Male,1,1,1,0,1,110,12905,6.6,132,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+346,22,Male,1,1,1,1,0,358,7243,4.5,193,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+347,58,Female,1,1,1,1,1,75,2149,0.5,162,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+348,58,Female,1,0,1,1,0,164,12636,5.1,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+349,49,Male,1,1,1,1,1,89,8524,0.7,19,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+350,52,Female,1,1,1,0,0,393,7899,5.0,28,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+351,42,Female,1,0,1,1,0,165,2838,5.6,38,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+352,70,Male,1,0,1,0,0,185,8144,1.8,82,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+353,15,Male,1,1,1,0,0,326,11888,6.6,194,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+354,54,Male,1,1,1,1,1,348,14531,7.3,62,0,1,Typhoid,Ciprofloxacin (standard dose)
+355,60,Female,1,0,0,1,0,70,12102,6.6,189,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+356,8,Male,1,1,1,1,0,80,11613,2.6,74,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+357,53,Female,1,1,1,1,0,296,9466,4.8,17,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+358,60,Male,1,1,1,1,1,76,13193,7.3,133,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+359,5,Male,1,1,1,0,0,122,3320,2.8,151,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+360,68,Male,1,1,0,0,0,146,14227,6.6,114,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+361,6,Female,1,1,1,1,1,210,3523,0.4,97,0,0,Typhoid,Azithromycin (pediatric dose)
+362,47,Female,1,1,0,0,0,395,7234,0.3,38,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+363,55,Male,1,1,1,0,1,349,14070,6.1,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+364,40,Male,1,0,1,0,1,348,8144,6.2,151,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+365,52,Male,0,1,1,1,0,336,2552,6.4,15,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+366,16,Female,1,0,1,0,1,261,5756,7.5,130,0,0,Typhoid,Ciprofloxacin (standard dose)
+367,13,Male,0,0,1,1,1,125,5671,1.2,177,0,0,Typhoid,Ciprofloxacin (standard dose)
+368,30,Female,1,0,1,1,0,192,2481,2.1,154,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+369,19,Male,1,0,0,0,0,83,2599,7.3,160,1,1,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+370,17,Male,1,1,0,1,1,385,9677,1.7,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+371,63,Male,1,0,1,1,0,53,11356,5.6,160,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+372,19,Male,1,1,1,1,1,377,14870,4.4,166,0,0,Typhoid,Ciprofloxacin (standard dose)
+373,58,Male,1,1,1,1,0,147,14424,0.9,143,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+374,55,Male,1,1,1,0,0,266,11195,2.5,93,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+375,62,Female,1,0,1,1,0,77,3982,4.3,113,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+376,23,Male,0,1,1,0,0,250,3634,6.9,158,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+377,9,Female,1,1,1,1,0,322,9830,5.7,157,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+378,12,Male,1,1,0,1,1,363,4997,5.1,147,0,0,Typhoid,Ciprofloxacin (standard dose)
+379,1,Male,1,1,0,1,1,176,2686,4.1,59,0,0,Typhoid,Azithromycin (pediatric dose)
+380,58,Female,1,1,1,0,1,251,13606,2.6,132,0,0,Typhoid,Ciprofloxacin (standard dose)
+381,1,Male,1,1,1,0,1,58,7529,1.2,66,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+382,34,Female,1,1,1,0,1,336,3759,3.4,126,0,0,Typhoid,Ciprofloxacin (standard dose)
+383,48,Female,1,1,0,0,0,137,9023,0.5,149,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+384,1,Male,1,0,1,0,1,367,8208,1.9,169,0,0,Typhoid,Azithromycin (pediatric dose)
+385,16,Female,1,1,1,1,0,68,9234,3.6,126,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+386,61,Female,1,0,1,0,1,130,4480,3.5,27,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+387,64,Male,1,1,1,1,1,156,11529,0.6,31,0,0,Typhoid,Ciprofloxacin (standard dose)
+388,63,Female,1,1,1,0,0,360,9476,4.8,58,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+389,69,Male,1,1,1,1,0,279,9770,4.5,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+390,22,Male,1,1,0,1,0,161,2114,0.9,87,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+391,67,Male,1,1,0,1,0,269,14149,7.6,19,0,0,Typhoid,Ciprofloxacin (standard dose)
+392,76,Male,1,1,1,1,0,172,2568,1.1,47,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+393,26,Female,1,1,1,0,0,293,11745,6.9,146,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+394,16,Male,1,1,1,1,0,227,9951,0.3,168,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+395,51,Male,1,0,1,0,1,114,4689,7.1,82,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+396,57,Female,1,1,1,0,1,52,6590,0.5,30,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+397,29,Male,0,1,0,1,1,256,5340,6.1,164,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+398,78,Male,1,0,1,0,1,70,4988,3.1,50,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+399,69,Female,0,1,1,1,0,342,5151,6.0,116,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+400,47,Female,1,0,1,0,0,64,13719,3.4,197,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+401,62,Female,1,1,1,0,1,392,5015,0.8,177,0,1,Typhoid,Ciprofloxacin (standard dose)
+402,69,Female,1,1,1,0,1,255,11013,6.2,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+403,76,Female,1,1,0,0,0,251,8345,0.8,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+404,16,Female,1,0,1,0,1,169,5574,7.4,95,0,0,Typhoid,Ciprofloxacin (standard dose)
+405,48,Female,1,0,1,0,1,186,9838,0.7,75,0,0,Typhoid,Ciprofloxacin (standard dose)
+406,39,Male,1,0,1,0,1,349,13979,4.0,32,0,0,Typhoid,Ciprofloxacin (standard dose)
+407,33,Female,1,1,0,1,1,344,3608,5.9,72,0,0,Typhoid,Ciprofloxacin (standard dose)
+408,23,Female,0,1,1,0,0,74,2559,3.3,90,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+409,10,Female,1,1,1,1,1,361,8621,2.0,135,0,0,Typhoid,Azithromycin (pediatric dose)
+410,69,Male,1,1,1,0,1,283,14255,6.1,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+411,34,Male,1,1,1,1,0,170,9126,6.3,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+412,52,Female,1,1,1,0,1,139,7565,7.4,77,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+413,10,Female,1,1,1,0,0,369,6435,3.2,26,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+414,19,Female,0,1,1,1,0,249,7650,4.2,25,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+415,58,Male,1,1,1,0,0,229,10803,3.1,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+416,1,Male,1,0,0,1,0,394,12355,2.3,177,0,0,Typhoid,Azithromycin (pediatric dose)
+417,69,Female,1,0,1,0,0,125,3881,6.1,41,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+418,4,Male,1,1,1,1,1,186,6169,2.9,118,0,1,Typhoid,Azithromycin (pediatric dose)
+419,16,Female,1,0,0,0,0,187,5863,3.6,81,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+420,24,Male,1,1,1,0,0,59,9436,3.4,103,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+421,2,Male,1,1,1,1,0,250,5708,5.8,59,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+422,32,Female,1,1,1,0,0,367,3709,7.4,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+423,24,Female,1,1,1,1,1,395,9860,5.4,81,0,0,Typhoid,Ciprofloxacin (standard dose)
+424,12,Female,1,0,1,0,1,268,11953,3.9,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+425,50,Female,1,1,1,1,1,109,3692,6.3,116,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+426,35,Male,1,1,1,0,1,196,11437,5.2,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+427,33,Male,1,1,1,1,0,156,2125,0.8,56,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+428,33,Male,0,1,1,1,1,87,14944,1.0,34,0,0,Typhoid,Ciprofloxacin (standard dose)
+429,61,Female,1,1,1,0,1,183,3199,0.6,62,0,0,Typhoid,Ciprofloxacin (standard dose)
+430,51,Male,1,1,1,0,0,270,8092,3.8,32,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+431,43,Female,1,1,1,0,1,352,4711,6.7,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+432,12,Male,1,0,1,1,1,182,13638,2.7,91,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+433,67,Female,1,1,0,0,1,383,11182,3.3,20,0,0,Typhoid,Ciprofloxacin (standard dose)
+434,65,Female,1,1,1,0,0,102,13257,7.3,53,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+435,33,Male,1,1,1,0,1,111,11713,6.7,25,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+436,40,Female,1,1,1,0,0,72,8228,5.4,126,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+437,74,Female,1,1,0,1,0,93,7995,2.4,167,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+438,43,Male,1,1,1,1,0,357,10182,1.2,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+439,44,Female,1,1,1,1,0,95,7502,0.4,108,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+440,29,Female,1,0,1,1,0,196,14920,1.1,69,0,0,Typhoid,Ciprofloxacin (standard dose)
+441,13,Female,1,1,1,1,0,265,7760,2.6,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+442,12,Male,1,0,1,0,1,389,7582,4.5,72,0,0,Typhoid,Ciprofloxacin (standard dose)
+443,46,Male,1,0,1,0,1,96,4498,0.8,51,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+444,2,Female,1,1,1,1,1,396,4565,1.3,30,0,0,Typhoid,Azithromycin (pediatric dose)
+445,35,Male,1,1,0,1,0,357,8989,1.7,84,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+446,8,Female,1,1,1,1,0,73,6790,5.2,107,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+447,26,Female,0,0,1,0,1,194,12789,5.0,179,0,0,Typhoid,Ciprofloxacin (standard dose)
+448,74,Female,0,1,1,0,0,138,7024,4.5,195,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+449,34,Female,1,1,1,0,1,223,10307,2.2,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+450,7,Female,1,1,1,1,1,113,3031,3.2,32,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+451,68,Male,0,1,1,1,0,168,3241,1.0,161,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+452,58,Female,1,1,1,1,1,272,3742,2.0,186,0,0,Typhoid,Ciprofloxacin (standard dose)
+453,75,Male,1,1,1,0,1,205,7709,7.2,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+454,29,Male,1,1,0,1,0,227,7999,7.8,152,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+455,36,Female,1,0,1,0,0,369,13830,5.3,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+456,21,Female,0,1,0,0,0,391,14591,7.4,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+457,36,Male,1,1,1,1,0,105,6090,5.2,52,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+458,10,Male,1,1,0,0,0,108,12167,0.6,51,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+459,73,Male,1,0,0,0,0,269,10160,8.0,126,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+460,24,Female,1,1,1,1,0,234,8883,1.1,59,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+461,64,Male,1,1,1,1,1,96,14375,5.6,131,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+462,49,Female,1,1,1,0,0,151,7129,2.2,176,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+463,36,Female,1,0,0,1,0,93,6403,3.3,144,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+464,24,Female,1,1,1,0,0,64,8577,5.3,58,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+465,23,Male,1,1,0,1,0,285,6897,3.7,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+466,62,Female,1,1,1,1,0,100,2163,2.2,97,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+467,37,Female,1,0,1,1,0,358,5310,2.9,138,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+468,12,Female,1,1,1,1,0,83,5388,2.9,138,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+469,55,Female,1,1,1,0,1,173,2995,7.7,41,0,0,Typhoid,Ciprofloxacin (standard dose)
+470,13,Female,1,0,1,0,1,126,8161,6.4,62,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+471,23,Male,1,0,1,0,0,172,3877,3.8,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+472,30,Female,1,1,1,0,0,254,12015,1.8,21,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+473,17,Female,1,0,1,1,1,277,10103,6.5,169,0,0,Typhoid,Ciprofloxacin (standard dose)
+474,62,Male,1,0,1,0,1,119,12487,1.5,99,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+475,13,Female,1,1,0,0,0,279,5264,1.9,126,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+476,59,Male,1,1,1,0,1,70,3348,3.1,103,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+477,19,Female,0,0,1,1,0,157,11995,7.1,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+478,49,Male,1,1,1,0,0,290,4251,1.3,32,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+479,12,Male,1,0,0,1,1,300,13092,1.2,47,0,1,Typhoid,Ciprofloxacin (standard dose)
+480,61,Female,1,0,0,0,1,184,9290,4.1,175,0,0,Typhoid,Ciprofloxacin (standard dose)
+481,19,Female,1,0,1,0,1,139,11785,2.4,110,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+482,76,Female,1,1,1,0,0,128,10018,4.7,136,0,1,Malaria,Artesunate (adjust dose for renal function)
+483,9,Male,1,0,0,1,0,226,8590,3.8,39,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+484,71,Male,1,0,1,1,0,347,9658,3.6,156,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+485,28,Male,1,1,1,1,0,357,2432,1.2,180,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+486,78,Female,1,1,1,0,1,151,7743,1.4,180,0,0,Typhoid,Ciprofloxacin (standard dose)
+487,52,Male,1,0,0,0,1,384,7247,6.6,18,0,0,Typhoid,Ciprofloxacin (standard dose)
+488,16,Male,0,1,1,1,1,161,9715,7.1,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+489,69,Female,1,0,1,0,1,230,5817,2.1,96,0,0,Typhoid,Ciprofloxacin (standard dose)
+490,12,Male,0,1,0,1,0,153,3070,1.2,24,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+491,25,Male,1,1,1,1,1,65,6600,0.7,49,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+492,52,Female,1,1,1,0,1,145,10306,5.0,113,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+493,53,Male,1,1,1,1,0,342,11631,5.8,118,0,0,Typhoid,Ciprofloxacin (standard dose)
+494,23,Female,1,1,1,0,1,195,11982,3.2,37,0,0,Typhoid,Ciprofloxacin (standard dose)
+495,16,Female,1,0,0,0,0,351,2994,5.5,79,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+496,57,Female,1,1,0,0,1,51,6318,5.8,96,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+497,39,Female,0,0,1,1,0,168,6731,7.5,167,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+498,53,Female,1,1,1,0,0,392,8068,0.8,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+499,42,Male,1,1,1,1,1,143,9670,1.8,31,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+500,58,Male,1,1,1,1,1,240,6767,0.8,199,0,0,Typhoid,Ciprofloxacin (standard dose)
+501,39,Female,1,1,1,1,0,52,2957,7.0,162,0,1,Malaria,Artesunate (adjust dose for renal function)
+502,14,Female,1,1,1,1,0,160,10287,6.4,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+503,5,Male,0,1,0,0,0,226,4154,4.7,167,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+504,35,Female,1,0,1,0,0,306,2631,0.9,184,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+505,75,Female,1,1,1,0,1,71,13876,2.4,187,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+506,18,Female,1,1,1,1,1,269,11893,2.6,45,0,0,Typhoid,Ciprofloxacin (standard dose)
+507,76,Male,0,1,0,1,0,222,8045,4.6,79,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+508,9,Male,1,1,1,1,1,273,2697,2.3,194,0,0,Typhoid,Azithromycin (pediatric dose)
+509,74,Female,1,0,1,1,0,114,2031,0.9,94,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+510,58,Female,1,1,1,1,1,326,8209,5.9,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+511,17,Male,1,1,0,0,0,298,6874,2.6,163,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+512,7,Male,0,0,1,1,0,309,7562,3.8,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+513,46,Female,1,1,1,1,1,180,10740,1.3,137,0,0,Typhoid,Ciprofloxacin (standard dose)
+514,13,Female,1,1,1,0,0,162,4248,6.5,145,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+515,40,Male,1,1,1,1,1,335,12085,4.7,84,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+516,42,Male,1,1,0,0,1,336,8192,7.2,185,0,0,Typhoid,Ciprofloxacin (standard dose)
+517,9,Male,0,0,1,1,0,260,13026,4.1,43,0,0,Typhoid,Azithromycin (pediatric dose)
+518,50,Female,1,1,1,1,0,69,11895,7.5,17,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+519,27,Male,1,1,1,1,1,264,8406,7.2,175,0,0,Typhoid,Ciprofloxacin (standard dose)
+520,66,Female,1,1,1,0,1,359,3156,4.7,89,0,0,Typhoid,Ciprofloxacin (standard dose)
+521,5,Male,1,1,1,1,0,300,10535,7.5,59,0,0,Typhoid,Azithromycin (pediatric dose)
+522,29,Male,1,0,1,1,0,320,7295,2.8,83,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+523,37,Male,1,0,0,0,1,229,14264,3.1,174,0,0,Typhoid,Ciprofloxacin (standard dose)
+524,38,Male,1,1,1,1,0,243,13654,0.7,125,0,0,Typhoid,Ciprofloxacin (standard dose)
+525,8,Female,1,1,1,1,0,362,8154,4.8,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+526,65,Female,1,1,1,1,0,128,4248,5.9,66,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+527,17,Male,1,0,1,0,1,229,11136,6.3,130,0,0,Typhoid,Ciprofloxacin (standard dose)
+528,71,Female,1,1,1,0,1,212,14072,1.5,117,0,0,Typhoid,Ciprofloxacin (standard dose)
+529,45,Male,0,1,0,1,1,251,12242,3.7,182,0,0,Typhoid,Ciprofloxacin (standard dose)
+530,4,Male,1,1,1,0,1,63,5285,1.7,155,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+531,36,Male,1,0,0,0,1,396,13047,5.4,94,0,0,Typhoid,Ciprofloxacin (standard dose)
+532,70,Male,1,1,1,1,0,295,11522,1.5,43,1,1,Typhoid,Ceftriaxone (safe in pregnancy)
+533,31,Female,1,1,1,1,1,63,4003,7.3,168,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+534,19,Male,1,1,1,1,0,148,5615,2.1,116,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+535,61,Male,1,1,1,0,1,82,11979,2.5,73,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+536,54,Female,1,1,1,0,0,306,12438,6.9,191,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+537,39,Male,1,1,1,0,0,83,5672,3.8,195,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+538,74,Male,1,1,1,0,1,68,9458,0.5,173,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+539,19,Male,1,0,1,1,1,201,4155,4.1,26,0,0,Typhoid,Ciprofloxacin (standard dose)
+540,39,Female,1,1,1,1,0,309,5479,1.0,178,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+541,67,Male,1,0,0,0,1,213,13212,7.9,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+542,45,Female,1,1,1,0,0,126,2051,4.8,148,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+543,13,Male,1,1,1,0,0,363,4159,2.3,149,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+544,58,Male,1,1,1,0,1,186,6390,4.6,45,0,0,Typhoid,Ciprofloxacin (standard dose)
+545,20,Female,1,1,1,0,0,257,5651,0.9,105,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+546,72,Male,1,0,1,1,1,291,9356,6.5,17,0,0,Typhoid,Ciprofloxacin (standard dose)
+547,61,Male,0,1,1,1,0,116,14107,7.4,118,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+548,39,Female,1,1,1,1,1,165,4112,7.0,189,0,1,Typhoid,Ciprofloxacin (standard dose)
+549,1,Female,1,0,1,0,1,251,12813,2.9,140,0,0,Typhoid,Azithromycin (pediatric dose)
+550,3,Female,1,1,1,1,0,299,14752,2.8,15,0,0,Typhoid,Azithromycin (pediatric dose)
+551,77,Female,0,0,1,1,0,327,7765,0.6,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+552,62,Female,1,1,1,1,1,161,14921,5.3,196,0,0,Typhoid,Ciprofloxacin (standard dose)
+553,63,Male,1,1,1,0,1,380,3354,4.4,192,0,0,Typhoid,Ciprofloxacin (standard dose)
+554,25,Female,0,0,1,1,0,283,7620,3.8,149,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+555,56,Male,1,1,0,1,0,225,5754,7.3,29,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+556,33,Male,1,0,1,1,0,192,2209,1.6,103,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+557,38,Male,1,0,1,0,0,81,8232,0.4,172,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+558,6,Female,1,0,1,0,0,230,9846,0.9,136,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+559,58,Female,1,1,1,0,0,116,8171,2.0,130,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+560,44,Male,1,1,1,0,1,53,2237,0.6,50,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+561,45,Female,1,1,1,1,1,335,10527,4.2,81,0,0,Typhoid,Ciprofloxacin (standard dose)
+562,32,Female,1,0,1,0,1,318,14030,2.7,147,0,0,Typhoid,Ciprofloxacin (standard dose)
+563,45,Female,1,0,1,0,1,285,10075,1.7,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+564,61,Female,0,1,0,0,1,326,3576,6.1,25,0,0,Typhoid,Ciprofloxacin (standard dose)
+565,47,Male,1,1,1,0,0,90,10691,1.9,80,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+566,21,Male,1,1,1,0,1,170,11756,5.6,170,0,0,Typhoid,Ciprofloxacin (standard dose)
+567,75,Female,1,0,1,1,1,324,10982,3.0,74,0,0,Typhoid,Ciprofloxacin (standard dose)
+568,36,Male,1,1,1,1,1,280,5540,4.2,152,0,0,Typhoid,Ciprofloxacin (standard dose)
+569,19,Female,1,1,1,0,0,353,13314,7.5,64,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+570,20,Female,1,1,1,0,1,135,11327,0.6,181,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+571,57,Male,1,1,1,0,1,112,14136,4.2,179,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+572,18,Male,1,0,1,0,1,241,12540,6.9,77,0,0,Typhoid,Ciprofloxacin (standard dose)
+573,47,Male,1,1,1,1,0,342,9257,4.8,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+574,49,Female,1,1,1,1,1,80,14516,2.4,52,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+575,14,Male,1,1,1,1,1,379,2149,3.4,134,0,0,Typhoid,Ciprofloxacin (standard dose)
+576,15,Female,1,1,1,1,0,195,13398,5.5,47,0,0,Typhoid,Ciprofloxacin (standard dose)
+577,31,Male,1,1,1,0,1,156,13720,7.2,89,0,0,Typhoid,Ciprofloxacin (standard dose)
+578,1,Male,1,1,1,1,0,159,3624,0.6,59,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+579,54,Female,1,0,1,1,1,325,9661,0.9,186,0,0,Typhoid,Ciprofloxacin (standard dose)
+580,3,Female,1,1,1,1,1,259,4574,2.8,143,0,0,Typhoid,Azithromycin (pediatric dose)
+581,16,Female,1,1,1,0,0,188,6428,2.1,67,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+582,57,Female,1,1,1,1,0,135,9529,2.3,189,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+583,75,Female,1,1,0,1,1,93,6269,2.0,175,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+584,12,Female,1,0,1,1,0,131,9769,1.8,81,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+585,74,Female,1,1,1,0,0,113,13476,1.3,157,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+586,16,Female,1,1,0,1,1,392,4108,7.5,119,0,0,Typhoid,Ciprofloxacin (standard dose)
+587,72,Male,1,0,1,1,0,370,5947,1.4,28,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+588,76,Female,1,1,1,1,0,104,9899,1.9,165,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+589,24,Female,1,0,1,1,1,123,6914,2.2,138,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+590,28,Male,1,1,1,1,0,178,8667,7.5,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+591,8,Female,1,1,0,0,0,305,4263,6.1,134,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+592,36,Male,1,1,1,1,1,280,11804,6.4,150,0,0,Typhoid,Ciprofloxacin (standard dose)
+593,8,Male,1,1,0,0,1,186,5815,1.1,196,0,0,Typhoid,Azithromycin (pediatric dose)
+594,58,Female,1,1,1,1,1,161,14911,6.7,50,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+595,60,Male,1,1,0,0,1,357,2577,3.4,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+596,50,Female,1,1,1,1,1,195,2422,2.3,194,0,0,Typhoid,Ciprofloxacin (standard dose)
+597,28,Male,1,1,1,1,0,82,4763,4.7,148,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+598,41,Male,1,1,1,1,0,309,3229,6.6,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+599,64,Male,1,0,1,1,0,136,5176,6.3,170,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+600,27,Female,1,1,1,1,0,380,10945,7.2,192,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+601,63,Female,1,0,0,1,1,314,2687,7.4,180,0,0,Typhoid,Ciprofloxacin (standard dose)
+602,17,Male,1,1,1,0,1,369,2722,2.1,172,0,0,Typhoid,Ciprofloxacin (standard dose)
+603,73,Male,1,1,1,0,0,79,2746,3.6,95,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+604,33,Female,1,1,0,0,1,281,6337,0.4,87,0,0,Typhoid,Ciprofloxacin (standard dose)
+605,77,Female,1,1,1,0,0,125,4712,7.1,196,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+606,29,Male,1,1,1,1,0,178,2707,1.5,85,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+607,13,Male,0,1,1,1,1,320,10626,6.9,60,0,1,Typhoid,Ciprofloxacin (standard dose)
+608,46,Female,1,0,1,1,0,138,2483,2.8,170,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+609,35,Female,1,0,1,0,0,219,13710,3.1,159,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+610,6,Female,1,0,1,0,0,177,3533,0.6,190,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+611,69,Female,1,1,1,1,0,223,2169,2.8,186,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+612,47,Female,0,0,0,1,1,75,3020,7.1,74,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+613,25,Male,0,1,1,0,1,110,9093,0.5,74,0,0,Typhoid,Ciprofloxacin (standard dose)
+614,66,Female,1,1,1,1,0,116,8466,3.4,19,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+615,10,Male,1,0,1,1,0,75,2847,0.5,149,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+616,56,Female,1,1,1,0,1,132,10887,3.2,195,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+617,30,Male,1,1,0,1,1,109,5346,1.6,159,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+618,5,Female,1,0,1,0,0,88,6013,2.2,73,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+619,33,Female,1,1,1,1,0,172,10078,7.1,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+620,65,Male,1,1,0,0,1,341,2031,3.7,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+621,18,Male,1,1,1,0,1,326,10368,2.4,59,0,0,Typhoid,Ciprofloxacin (standard dose)
+622,49,Female,1,1,0,1,0,353,13156,4.8,94,0,0,Typhoid,Ciprofloxacin (standard dose)
+623,11,Female,0,1,1,0,1,331,12304,1.4,27,0,0,Typhoid,Azithromycin (pediatric dose)
+624,26,Female,1,1,1,1,0,240,9877,2.3,97,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+625,63,Female,1,0,1,0,0,341,8170,4.5,26,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+626,59,Female,1,1,1,0,0,201,9830,2.1,178,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+627,27,Male,1,1,1,0,1,282,14078,5.5,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+628,49,Male,1,0,1,0,0,195,11694,4.1,30,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+629,77,Female,1,1,1,1,0,320,4315,6.2,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+630,33,Male,1,1,1,0,0,384,12836,7.6,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+631,1,Male,1,1,1,1,1,183,2065,1.2,118,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+632,21,Male,1,1,0,1,0,220,14420,2.9,148,0,0,Typhoid,Ciprofloxacin (standard dose)
+633,55,Female,1,1,1,1,0,77,3928,2.8,146,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+634,6,Male,1,1,1,0,0,185,7011,1.5,172,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+635,69,Female,1,1,0,1,1,290,9533,6.5,117,0,0,Typhoid,Ciprofloxacin (standard dose)
+636,5,Male,1,1,1,0,0,393,8225,6.2,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+637,3,Female,1,1,1,0,0,277,7447,4.0,188,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+638,53,Male,1,1,0,0,0,336,2584,4.4,41,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+639,23,Female,1,1,1,0,1,352,8470,0.8,187,0,0,Typhoid,Ciprofloxacin (standard dose)
+640,53,Female,1,1,1,0,0,83,8685,4.6,51,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+641,37,Male,1,1,1,1,1,51,7244,6.4,151,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+642,74,Female,1,1,1,0,1,244,10154,4.7,75,0,0,Typhoid,Ciprofloxacin (standard dose)
+643,74,Female,1,0,1,0,1,143,9951,2.3,49,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+644,17,Female,1,1,1,1,0,377,3748,5.4,120,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+645,78,Female,1,1,1,0,1,357,9670,3.1,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+646,73,Female,1,0,0,0,0,184,4204,4.5,163,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+647,1,Female,1,1,0,0,0,253,13822,4.1,159,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+648,51,Female,1,1,1,1,1,299,3892,3.2,69,0,0,Typhoid,Ciprofloxacin (standard dose)
+649,45,Female,1,1,1,0,0,196,9018,5.8,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+650,77,Male,1,0,1,0,0,395,12621,7.1,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+651,4,Male,1,1,0,1,0,397,5093,0.3,20,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+652,62,Female,1,1,1,1,1,303,2973,7.5,135,0,0,Typhoid,Ciprofloxacin (standard dose)
+653,65,Female,0,0,0,1,0,383,6024,4.2,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+654,32,Male,1,1,1,1,1,225,12834,5.7,64,0,1,Typhoid,Ciprofloxacin (standard dose)
+655,34,Male,0,1,0,0,1,174,11634,6.9,179,0,0,Typhoid,Ciprofloxacin (standard dose)
+656,72,Male,1,0,0,0,1,300,8615,3.9,27,0,0,Typhoid,Ciprofloxacin (standard dose)
+657,39,Female,1,1,1,0,0,180,6329,6.7,39,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+658,26,Male,1,1,1,0,1,99,8715,1.7,137,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+659,34,Female,1,1,1,0,0,142,3477,1.5,143,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+660,54,Female,1,0,1,0,0,359,7689,5.4,63,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+661,3,Male,0,0,1,1,0,269,10962,7.0,136,0,0,Typhoid,Azithromycin (pediatric dose)
+662,50,Female,1,0,1,1,0,383,9329,7.2,49,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+663,12,Female,1,1,0,0,0,383,8444,5.3,97,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+664,65,Female,1,1,1,1,0,69,10497,4.3,67,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+665,54,Female,1,0,1,0,0,254,2001,2.9,194,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+666,5,Male,1,0,1,0,0,140,10462,7.8,196,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+667,57,Male,1,1,0,1,1,222,14708,2.8,90,0,0,Typhoid,Ciprofloxacin (standard dose)
+668,17,Female,1,1,1,0,1,238,13406,6.0,118,0,0,Typhoid,Ciprofloxacin (standard dose)
+669,47,Female,1,1,1,0,1,361,8843,4.4,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+670,23,Male,1,1,1,0,0,51,11055,5.0,57,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+671,79,Female,1,1,0,1,0,217,7972,3.3,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+672,14,Male,1,0,0,1,1,73,9903,7.7,175,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+673,66,Female,1,1,1,0,0,117,7105,4.7,107,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+674,75,Female,1,1,1,1,1,243,12931,7.5,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+675,51,Male,0,1,1,1,0,133,9702,0.4,92,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+676,38,Male,1,1,1,1,1,256,4914,4.7,21,0,0,Typhoid,Ciprofloxacin (standard dose)
+677,64,Male,1,0,1,1,0,98,7156,5.8,84,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+678,38,Male,1,0,1,0,0,81,10298,6.0,163,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+679,50,Female,1,1,1,0,1,366,5168,7.3,50,0,0,Typhoid,Ciprofloxacin (standard dose)
+680,30,Male,0,0,1,1,0,219,14836,0.3,118,0,1,Typhoid,Ciprofloxacin (standard dose)
+681,79,Female,1,0,0,1,0,178,4599,0.3,68,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+682,51,Male,1,0,0,1,0,151,7716,3.9,161,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+683,63,Male,1,0,1,1,1,84,4235,0.5,39,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+684,52,Female,1,1,0,1,0,356,4799,7.8,81,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+685,38,Male,0,0,1,1,0,248,9013,2.0,123,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+686,79,Male,1,1,0,1,0,350,11703,3.9,195,0,0,Typhoid,Ciprofloxacin (standard dose)
+687,30,Male,0,1,1,1,0,126,7473,0.8,62,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+688,51,Male,1,1,1,1,1,370,2018,4.3,184,0,1,Typhoid,Ciprofloxacin (standard dose)
+689,5,Female,1,0,1,0,0,63,2858,3.2,189,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+690,29,Female,1,1,0,0,0,398,11608,0.6,105,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+691,4,Male,1,0,1,0,0,180,7380,2.9,184,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+692,10,Male,1,1,1,1,0,287,5032,3.3,16,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+693,56,Male,1,1,1,1,0,329,6505,7.9,148,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+694,17,Female,1,1,0,1,0,114,11618,1.9,141,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+695,74,Female,1,1,1,0,0,187,7789,4.5,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+696,17,Female,1,1,1,0,1,318,4531,7.9,120,0,0,Typhoid,Ciprofloxacin (standard dose)
+697,69,Female,0,1,1,1,0,277,9471,6.4,54,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+698,34,Male,1,1,1,0,1,250,6719,7.9,72,0,0,Typhoid,Ciprofloxacin (standard dose)
+699,6,Male,1,1,0,0,0,191,14943,7.8,92,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+700,53,Male,1,1,1,0,0,149,6863,4.1,47,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+701,66,Female,1,1,1,0,0,187,6038,5.7,76,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+702,77,Male,1,1,1,1,0,217,14305,1.2,26,0,0,Typhoid,Ciprofloxacin (standard dose)
+703,43,Female,0,1,1,0,1,148,12423,3.7,140,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+704,75,Female,1,1,0,1,1,360,4452,6.5,63,0,0,Typhoid,Ciprofloxacin (standard dose)
+705,23,Male,1,1,1,0,1,368,4846,4.2,102,0,0,Typhoid,Ciprofloxacin (standard dose)
+706,55,Male,1,0,0,1,1,376,10064,5.7,92,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+707,75,Male,0,1,1,0,0,115,13394,6.0,19,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+708,16,Female,1,0,1,1,0,384,8622,2.3,193,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+709,8,Female,1,1,1,1,1,378,12008,7.0,83,0,0,Typhoid,Azithromycin (pediatric dose)
+710,4,Male,1,0,1,0,1,96,11972,3.8,125,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+711,4,Male,0,0,1,1,0,386,14295,1.9,174,0,0,Typhoid,Azithromycin (pediatric dose)
+712,56,Female,1,1,1,1,0,280,10896,7.0,191,0,0,Typhoid,Ciprofloxacin (standard dose)
+713,25,Male,1,1,1,0,0,357,11533,3.5,74,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+714,67,Female,1,0,0,0,1,195,5462,6.1,60,0,0,Typhoid,Ciprofloxacin (standard dose)
+715,67,Female,1,1,0,1,0,256,13782,4.5,183,0,0,Typhoid,Ciprofloxacin (standard dose)
+716,27,Male,1,0,1,1,0,195,3159,3.2,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+717,32,Male,1,0,1,0,0,201,6626,6.5,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+718,50,Male,1,1,0,0,1,328,9056,4.8,126,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+719,61,Male,1,1,1,1,0,189,5722,3.3,114,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+720,51,Female,1,0,1,1,1,200,13630,1.1,160,0,0,Typhoid,Ciprofloxacin (standard dose)
+721,19,Female,1,1,1,1,0,70,5560,7.2,127,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+722,21,Female,1,0,1,0,1,303,13274,0.6,111,0,0,Typhoid,Ciprofloxacin (standard dose)
+723,5,Male,1,1,1,1,1,113,8117,6.9,65,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+724,42,Female,1,1,1,0,0,267,8589,3.1,132,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+725,61,Male,1,1,1,0,0,121,11907,5.2,50,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+726,22,Male,1,1,0,1,0,211,8849,7.4,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+727,21,Male,1,1,1,1,0,179,4243,1.5,117,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+728,70,Male,1,1,1,0,1,118,10177,4.7,48,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+729,1,Male,1,0,1,0,0,274,3760,6.2,154,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+730,5,Male,1,1,1,1,0,295,7442,6.1,147,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+731,12,Female,1,1,1,1,0,117,14199,4.3,62,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+732,46,Male,1,0,1,1,0,156,11988,5.1,118,0,1,Typhoid,Ciprofloxacin (standard dose)
+733,34,Female,1,0,1,1,1,158,9679,6.1,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+734,49,Female,1,1,1,0,0,377,4675,6.8,138,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+735,78,Male,1,1,1,1,1,152,9124,6.2,54,0,0,Typhoid,Ciprofloxacin (standard dose)
+736,45,Male,1,0,1,1,1,190,7781,3.0,155,0,0,Typhoid,Ciprofloxacin (standard dose)
+737,27,Male,1,0,1,1,0,114,5236,8.0,40,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+738,73,Female,1,1,1,1,0,183,7898,3.6,156,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+739,26,Male,1,1,1,1,1,248,10235,0.5,110,0,0,Typhoid,Ciprofloxacin (standard dose)
+740,47,Female,1,1,1,0,0,204,10680,3.1,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+741,56,Male,1,1,0,0,0,128,6276,1.3,180,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+742,63,Male,1,0,1,1,0,299,13340,1.2,94,0,0,Typhoid,Ciprofloxacin (standard dose)
+743,48,Female,1,1,1,0,0,136,6723,2.5,71,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+744,61,Female,1,1,0,0,1,353,11148,0.7,164,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+745,26,Male,0,1,1,1,0,290,12306,5.6,125,0,0,Typhoid,Ciprofloxacin (standard dose)
+746,36,Female,1,0,1,1,0,137,7644,0.9,158,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+747,1,Female,1,1,1,0,1,373,3115,1.9,90,0,1,Typhoid,Azithromycin (pediatric dose)
+748,8,Female,1,1,0,1,1,221,3781,1.0,43,0,0,Typhoid,Azithromycin (pediatric dose)
+749,52,Female,1,1,1,1,0,66,13018,0.8,144,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+750,79,Female,1,1,1,1,1,272,10842,2.4,196,0,0,Typhoid,Ciprofloxacin (standard dose)
+751,47,Male,1,0,1,1,0,343,3876,4.7,16,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+752,56,Male,1,1,1,0,1,359,7363,7.7,17,0,0,Typhoid,Ciprofloxacin (standard dose)
+753,14,Female,1,1,1,0,0,268,10532,7.0,198,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+754,28,Male,1,1,1,0,0,283,13142,7.0,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+755,78,Male,1,1,1,1,1,297,5375,1.7,25,0,0,Typhoid,Ciprofloxacin (standard dose)
+756,2,Female,1,1,1,1,0,101,12637,2.3,174,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+757,26,Male,1,1,1,1,1,64,4750,0.9,18,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+758,14,Female,1,1,0,1,0,373,12336,6.3,151,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+759,59,Female,1,0,1,1,1,161,11546,0.8,102,0,0,Typhoid,Ciprofloxacin (standard dose)
+760,56,Male,1,1,1,1,1,233,5276,4.6,127,0,1,Typhoid,Ciprofloxacin (standard dose)
+761,7,Female,1,1,1,0,0,56,2448,2.2,198,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+762,3,Female,1,1,0,0,1,100,7537,2.2,30,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+763,23,Female,1,1,1,1,0,363,6172,7.9,100,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+764,18,Female,1,1,0,0,1,290,14836,6.1,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+765,38,Female,1,1,0,0,0,294,10989,6.7,178,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+766,15,Male,1,1,1,1,1,235,5496,4.7,38,0,0,Typhoid,Ciprofloxacin (standard dose)
+767,64,Male,1,1,1,0,0,336,4182,7.0,78,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+768,28,Female,0,1,1,1,0,141,5326,5.3,70,0,1,Malaria,Artesunate (adjust dose for renal function)
+769,74,Female,1,0,0,0,0,155,10837,7.6,103,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+770,39,Male,1,0,1,0,0,62,2719,2.5,36,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+771,57,Female,1,1,0,0,1,195,3522,4.9,194,0,0,Typhoid,Ciprofloxacin (standard dose)
+772,17,Male,0,0,1,1,1,168,8756,5.6,64,0,1,Typhoid,Ciprofloxacin (standard dose)
+773,44,Female,1,0,1,0,1,252,8627,3.3,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+774,25,Female,0,1,1,1,0,190,3069,7.1,37,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+775,17,Female,1,1,1,1,0,164,7562,7.8,97,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+776,13,Female,1,1,0,1,0,201,9749,4.1,33,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+777,25,Female,1,1,1,0,1,106,14935,3.3,194,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+778,68,Female,0,1,1,0,1,206,6887,3.9,176,0,0,Typhoid,Ciprofloxacin (standard dose)
+779,10,Female,1,1,1,1,0,359,6674,6.9,43,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+780,67,Male,1,0,1,1,0,182,13267,5.3,75,0,0,Typhoid,Ciprofloxacin (standard dose)
+781,18,Male,1,1,0,1,0,212,13999,0.6,99,0,0,Typhoid,Ciprofloxacin (standard dose)
+782,34,Male,1,1,1,0,1,324,13553,4.5,49,0,0,Typhoid,Ciprofloxacin (standard dose)
+783,8,Female,1,1,1,1,1,232,4156,0.4,19,0,0,Typhoid,Azithromycin (pediatric dose)
+784,40,Female,1,1,1,0,1,126,9944,6.3,90,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+785,42,Female,1,1,0,0,0,374,14747,2.8,21,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+786,41,Female,1,0,0,0,1,93,12505,3.9,183,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+787,6,Female,1,1,1,0,1,255,13697,6.4,144,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+788,52,Female,1,1,1,0,0,87,6139,0.7,152,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+789,26,Female,1,1,1,0,0,367,7629,1.5,116,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+790,64,Male,0,0,0,1,0,71,9087,3.4,58,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+791,59,Female,0,1,1,0,0,122,7078,2.1,84,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+792,56,Male,1,1,1,1,1,290,8405,2.9,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+793,59,Male,1,0,1,0,0,203,8871,8.0,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+794,70,Female,1,1,1,0,1,286,2632,6.7,76,0,0,Typhoid,Ciprofloxacin (standard dose)
+795,33,Female,1,1,1,0,0,54,4199,7.1,34,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+796,53,Male,1,1,1,0,0,270,13255,7.5,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+797,22,Male,1,1,1,1,0,359,7353,2.9,179,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+798,21,Female,1,1,0,0,0,135,4910,2.6,86,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+799,70,Female,0,1,1,1,0,226,2622,2.1,134,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+800,70,Male,1,1,1,0,0,308,8073,6.7,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+801,4,Female,1,0,1,1,0,269,2360,5.5,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+802,75,Female,0,1,1,1,0,87,12559,2.1,141,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+803,62,Female,1,0,1,0,0,191,8365,3.2,127,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+804,62,Male,1,0,1,0,0,284,10401,4.2,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+805,24,Male,1,1,1,0,0,252,13659,4.4,94,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+806,55,Male,1,1,1,1,1,378,11122,7.1,42,0,0,Typhoid,Ciprofloxacin (standard dose)
+807,9,Female,1,1,0,0,0,343,14776,3.2,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+808,3,Female,1,1,0,1,1,221,5943,7.3,153,0,1,Typhoid,Azithromycin (pediatric dose)
+809,31,Male,0,1,1,1,0,174,14888,3.7,184,0,0,Typhoid,Ciprofloxacin (standard dose)
+810,40,Male,1,0,0,1,1,375,6869,6.0,165,0,0,Typhoid,Ciprofloxacin (standard dose)
+811,36,Male,1,1,1,1,0,114,10128,7.5,44,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+812,24,Female,1,1,1,1,1,330,2877,7.3,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+813,6,Male,0,1,1,0,0,321,6795,0.7,73,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+814,66,Male,1,1,1,1,1,293,9791,1.9,170,0,0,Typhoid,Ciprofloxacin (standard dose)
+815,75,Female,1,1,1,1,0,64,12691,4.0,93,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+816,4,Female,1,1,0,0,0,275,4523,3.6,117,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+817,79,Female,1,0,1,1,1,180,14543,5.2,128,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+818,6,Male,1,1,1,0,0,244,8270,7.6,175,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+819,51,Female,1,1,1,1,0,342,10583,1.2,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+820,62,Female,1,1,1,1,0,258,14094,3.8,112,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+821,57,Male,1,0,1,0,1,162,8623,1.8,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+822,66,Female,1,1,0,1,1,293,7088,7.2,171,0,0,Typhoid,Ciprofloxacin (standard dose)
+823,79,Male,1,0,1,0,0,215,9564,7.7,176,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+824,75,Male,1,1,0,0,1,240,9066,4.0,56,0,0,Typhoid,Ciprofloxacin (standard dose)
+825,8,Female,1,1,1,0,0,306,8545,1.1,194,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+826,26,Female,1,0,1,1,0,376,4321,6.3,61,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+827,51,Female,1,1,1,0,1,267,10149,5.7,88,0,0,Typhoid,Ciprofloxacin (standard dose)
+828,45,Female,1,0,1,0,1,324,10125,3.0,65,0,0,Typhoid,Ciprofloxacin (standard dose)
+829,44,Female,1,1,0,1,1,101,14173,7.1,187,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+830,5,Female,1,1,1,0,0,207,10330,7.8,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+831,70,Male,1,0,0,0,0,104,10294,4.6,134,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+832,26,Male,1,0,0,0,0,63,7333,4.7,89,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+833,68,Female,1,1,1,0,0,318,10675,2.6,176,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+834,19,Male,1,0,1,0,0,389,9858,4.8,163,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+835,20,Female,1,0,1,0,1,139,6319,3.7,137,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+836,12,Male,1,1,1,1,1,76,7389,2.6,155,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+837,47,Male,1,1,1,1,0,138,14265,0.8,196,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+838,1,Male,1,1,1,0,0,90,3848,2.2,167,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+839,14,Female,0,0,0,0,1,353,12076,1.8,136,0,0,Typhoid,Ciprofloxacin (standard dose)
+840,64,Male,1,0,1,0,0,317,5205,4.5,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+841,38,Female,1,0,1,1,1,187,4161,4.9,15,0,1,Typhoid,Ciprofloxacin (standard dose)
+842,37,Male,1,0,1,0,0,55,3464,5.0,83,0,1,Malaria,Artesunate (adjust dose for renal function)
+843,11,Male,1,1,1,0,0,291,2643,3.3,100,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+844,77,Male,1,1,1,1,1,211,13628,3.5,85,0,0,Typhoid,Ciprofloxacin (standard dose)
+845,3,Male,1,0,1,0,0,229,7351,6.7,27,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+846,33,Male,1,1,1,0,0,346,6553,4.0,194,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+847,6,Female,1,1,1,1,0,55,8518,7.9,37,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+848,50,Female,1,1,1,1,1,320,7723,3.7,163,0,0,Typhoid,Ciprofloxacin (standard dose)
+849,10,Male,1,1,1,0,1,321,9946,5.3,20,0,1,Typhoid,Azithromycin (pediatric dose)
+850,5,Male,1,1,1,1,0,205,2610,0.7,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+851,23,Male,1,0,1,0,0,134,6302,5.3,90,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+852,10,Male,1,0,1,1,1,249,3543,6.9,182,0,0,Typhoid,Azithromycin (pediatric dose)
+853,44,Female,1,1,1,0,0,59,13731,7.6,23,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+854,2,Male,1,0,1,1,1,187,3466,8.0,192,0,0,Typhoid,Azithromycin (pediatric dose)
+855,13,Female,1,1,1,1,0,291,11108,2.5,42,0,0,Typhoid,Ciprofloxacin (standard dose)
+856,40,Male,1,1,1,1,0,250,8236,4.7,153,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+857,2,Female,1,1,1,1,1,205,3181,3.8,130,0,0,Typhoid,Azithromycin (pediatric dose)
+858,65,Male,1,1,1,1,0,324,4146,4.6,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+859,63,Male,1,1,1,0,1,274,4272,1.5,89,0,0,Typhoid,Ciprofloxacin (standard dose)
+860,73,Female,0,1,1,0,0,117,11043,6.9,102,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+861,17,Male,1,1,0,1,0,233,6536,7.3,70,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+862,9,Male,1,0,1,1,1,244,2719,3.8,119,0,0,Typhoid,Azithromycin (pediatric dose)
+863,75,Male,1,1,1,0,0,91,6680,2.5,49,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+864,15,Female,1,0,1,1,1,200,12206,1.4,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+865,24,Male,1,1,1,1,0,133,5472,5.6,127,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+866,38,Male,1,1,1,1,1,183,5642,2.7,113,0,0,Typhoid,Ciprofloxacin (standard dose)
+867,35,Female,1,1,0,1,1,358,14062,7.3,161,0,1,Typhoid,Ciprofloxacin (standard dose)
+868,49,Female,1,1,1,0,0,347,2063,5.5,45,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+869,69,Female,1,1,1,0,1,79,2559,5.3,95,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+870,62,Male,1,1,1,0,1,58,9446,4.6,64,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+871,60,Male,1,0,0,0,0,219,3733,0.7,101,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+872,50,Male,1,1,1,1,0,339,10861,7.5,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+873,78,Female,1,1,1,1,0,217,5894,5.1,15,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+874,75,Male,1,1,1,1,0,393,3542,8.0,139,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+875,9,Male,1,1,1,1,0,194,11463,4.4,152,0,0,Typhoid,Azithromycin (pediatric dose)
+876,34,Female,1,0,1,0,0,277,4415,5.8,150,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+877,76,Female,0,1,1,0,0,355,12983,0.7,120,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+878,35,Female,0,1,1,0,1,125,14905,5.2,139,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+879,1,Female,1,1,1,0,0,272,8090,6.2,168,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+880,40,Female,0,0,0,1,1,226,7217,6.3,176,0,0,Typhoid,Ciprofloxacin (standard dose)
+881,64,Male,1,1,1,0,0,238,7387,6.2,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+882,22,Female,1,1,1,0,0,351,7179,2.0,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+883,60,Male,1,0,1,0,1,95,10187,7.8,143,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+884,64,Male,1,1,1,1,0,66,8643,8.0,190,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+885,72,Female,1,1,0,0,0,115,9660,0.9,167,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+886,11,Female,1,1,0,0,0,310,13246,7.5,38,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+887,14,Female,1,1,1,0,0,172,4458,2.5,189,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+888,60,Male,1,1,1,1,0,280,13257,5.6,98,0,0,Typhoid,Ciprofloxacin (standard dose)
+889,30,Female,1,1,1,0,1,174,11355,2.9,134,0,0,Typhoid,Ciprofloxacin (standard dose)
+890,35,Female,1,1,1,1,0,161,8028,7.8,83,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+891,37,Female,1,0,1,1,1,321,7447,1.1,174,0,0,Typhoid,Ciprofloxacin (standard dose)
+892,5,Female,1,0,0,1,1,130,6559,4.1,159,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+893,78,Female,0,1,0,1,0,295,4749,3.6,120,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+894,26,Male,1,1,1,0,0,396,3948,2.8,83,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+895,62,Male,1,0,1,0,1,377,8306,5.3,25,0,0,Typhoid,Ciprofloxacin (standard dose)
+896,4,Male,1,1,1,0,1,264,10251,1.3,180,0,0,Typhoid,Azithromycin (pediatric dose)
+897,42,Female,1,1,1,1,0,284,10092,5.8,161,0,0,Typhoid,Ciprofloxacin (standard dose)
+898,18,Female,1,0,1,0,0,131,13294,7.9,117,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+899,40,Female,0,1,1,0,0,343,10524,6.5,159,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+900,72,Male,1,0,1,1,0,359,14363,6.9,27,0,0,Typhoid,Ciprofloxacin (standard dose)
+901,39,Female,0,1,1,1,0,125,2189,3.1,15,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+902,14,Female,1,1,0,0,1,64,13752,2.8,16,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+903,32,Female,1,1,0,1,0,269,8008,4.3,123,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+904,51,Male,1,0,1,1,1,279,9482,0.7,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+905,38,Female,1,1,1,0,1,314,2295,7.6,18,0,0,Typhoid,Ciprofloxacin (standard dose)
+906,23,Male,0,1,1,0,0,313,12740,1.4,71,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+907,63,Female,1,1,1,1,0,159,10368,7.3,127,0,0,Typhoid,Ciprofloxacin (standard dose)
+908,15,Male,0,0,1,1,1,356,10168,0.9,37,0,0,Typhoid,Ciprofloxacin (standard dose)
+909,25,Male,1,1,0,0,1,249,2799,6.6,138,0,0,Typhoid,Ciprofloxacin (standard dose)
+910,17,Male,1,1,1,0,1,275,10997,1.5,131,0,0,Typhoid,Ciprofloxacin (standard dose)
+911,66,Female,1,1,1,1,0,234,9003,0.6,144,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+912,78,Female,1,1,1,1,0,80,11934,5.8,101,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+913,53,Male,1,1,1,1,0,151,10406,2.5,168,0,0,Typhoid,Ciprofloxacin (standard dose)
+914,51,Male,1,1,1,0,0,308,12071,5.8,139,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+915,39,Female,1,0,1,0,1,148,4700,4.6,125,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+916,51,Female,1,1,1,1,0,388,10788,1.1,21,0,0,Typhoid,Ciprofloxacin (standard dose)
+917,70,Male,1,0,1,0,1,348,11909,7.5,58,0,0,Typhoid,Ciprofloxacin (standard dose)
+918,6,Female,1,1,1,1,0,334,11547,3.8,175,0,0,Typhoid,Azithromycin (pediatric dose)
+919,67,Female,1,0,1,1,1,315,14415,6.0,127,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+920,7,Female,1,1,0,0,1,189,11484,4.2,178,0,0,Typhoid,Azithromycin (pediatric dose)
+921,51,Female,1,0,0,1,0,351,12790,5.0,18,0,0,Typhoid,Ciprofloxacin (standard dose)
+922,72,Male,1,1,1,0,1,335,7873,2.6,132,0,0,Typhoid,Ciprofloxacin (standard dose)
+923,42,Female,1,1,1,1,0,399,13629,1.8,37,0,1,Typhoid,Ciprofloxacin (standard dose)
+924,64,Female,1,0,1,0,0,265,6714,4.5,167,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+925,15,Male,1,0,1,0,1,81,8491,3.7,104,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+926,29,Male,1,0,1,1,1,352,10333,3.3,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+927,33,Female,1,1,1,1,0,137,13408,5.5,169,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+928,27,Female,1,1,1,0,0,112,4839,5.6,65,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+929,36,Female,0,1,1,1,1,328,14532,0.7,129,0,0,Typhoid,Ciprofloxacin (standard dose)
+930,29,Female,1,0,0,0,1,123,5513,2.9,95,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+931,38,Male,1,1,0,0,0,355,12942,3.5,117,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+932,57,Male,1,1,1,0,1,173,11906,1.0,94,0,0,Typhoid,Ciprofloxacin (standard dose)
+933,27,Male,1,1,1,0,0,318,3135,2.1,165,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+934,55,Female,1,1,0,0,0,334,8357,0.7,117,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+935,33,Female,1,0,0,0,0,170,13913,8.0,23,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+936,68,Female,0,0,1,0,0,395,12101,6.0,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+937,66,Female,1,0,1,0,1,261,4247,1.0,49,0,0,Typhoid,Ciprofloxacin (standard dose)
+938,10,Male,1,0,1,0,0,197,8548,0.5,64,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+939,5,Male,1,0,1,1,1,127,6516,5.8,38,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+940,74,Female,1,0,1,0,0,63,6102,3.7,166,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+941,38,Male,1,1,1,1,1,185,3548,6.4,161,0,0,Typhoid,Ciprofloxacin (standard dose)
+942,13,Female,1,1,1,1,1,353,12831,7.4,53,0,0,Typhoid,Ciprofloxacin (standard dose)
+943,31,Female,1,1,1,1,1,329,14958,4.9,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+944,47,Male,1,1,1,1,1,128,8532,1.7,167,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+945,52,Female,1,1,1,1,0,292,6511,6.3,169,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+946,56,Female,1,0,0,0,1,242,4831,7.7,46,0,0,Typhoid,Ciprofloxacin (standard dose)
+947,15,Male,1,1,1,1,1,291,11198,4.8,153,0,0,Typhoid,Ciprofloxacin (standard dose)
+948,29,Female,0,0,1,1,0,100,13413,5.6,122,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+949,8,Female,1,1,1,1,1,281,5062,2.9,47,0,0,Typhoid,Azithromycin (pediatric dose)
+950,5,Male,1,1,1,1,0,308,14715,3.2,161,0,0,Typhoid,Azithromycin (pediatric dose)
+951,29,Female,1,1,1,0,0,267,9975,6.0,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+952,47,Male,0,0,0,1,1,255,5052,7.4,125,0,1,Typhoid,Ciprofloxacin (standard dose)
+953,68,Female,1,0,1,1,0,363,14621,5.1,135,0,0,Typhoid,Ciprofloxacin (standard dose)
+954,76,Male,1,1,1,0,1,360,12511,6.4,30,0,1,Typhoid,Ciprofloxacin (standard dose)
+955,45,Male,1,0,1,0,0,169,9210,1.6,25,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+956,2,Male,1,1,1,1,0,129,5539,1.9,112,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+957,27,Female,1,1,0,1,0,91,12558,4.4,130,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+958,36,Male,1,1,1,0,0,70,2526,1.7,197,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+959,36,Male,1,1,0,1,1,59,4807,5.2,39,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+960,26,Male,1,1,1,0,0,362,11387,2.5,107,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+961,43,Male,1,0,1,0,0,202,3753,6.4,125,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+962,27,Male,1,1,0,0,0,361,11864,6.5,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+963,69,Female,1,1,1,0,0,343,8882,3.9,176,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+964,20,Female,1,1,0,0,1,135,12220,1.7,26,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+965,11,Female,1,0,0,0,0,162,3654,5.3,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+966,74,Female,1,1,1,1,1,238,14741,7.9,141,0,0,Typhoid,Ciprofloxacin (standard dose)
+967,38,Female,1,1,1,1,1,161,6841,5.1,43,0,0,Typhoid,Ciprofloxacin (standard dose)
+968,6,Female,1,1,1,0,1,224,6041,0.6,193,0,0,Typhoid,Azithromycin (pediatric dose)
+969,72,Female,1,1,1,0,1,359,7024,0.4,135,0,0,Typhoid,Ciprofloxacin (standard dose)
+970,23,Male,1,0,1,0,0,351,11039,2.8,138,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+971,47,Female,1,1,1,1,0,53,11059,1.8,165,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+972,46,Male,1,1,0,0,1,271,10965,6.6,47,0,0,Typhoid,Ciprofloxacin (standard dose)
+973,12,Male,1,1,0,0,1,270,10734,6.8,150,0,0,Typhoid,Ciprofloxacin (standard dose)
+974,13,Female,1,1,1,1,1,220,6417,2.3,184,0,0,Typhoid,Ciprofloxacin (standard dose)
+975,62,Male,1,0,1,1,1,367,10977,2.8,91,0,0,Typhoid,Ciprofloxacin (standard dose)
+976,60,Male,1,1,1,0,0,262,13497,2.1,55,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+977,43,Male,1,1,1,0,0,302,6635,7.3,88,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+978,76,Male,1,1,1,0,1,173,4883,4.2,77,0,1,Typhoid,Ciprofloxacin (standard dose)
+979,68,Female,1,1,0,1,1,177,7884,5.4,28,0,0,Typhoid,Ciprofloxacin (standard dose)
+980,5,Female,1,1,0,1,0,262,2448,3.5,89,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+981,37,Female,1,1,1,0,1,161,5310,5.2,188,0,0,Typhoid,Ciprofloxacin (standard dose)
+982,72,Female,1,0,1,1,0,134,6585,3.3,81,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+983,31,Female,1,1,1,0,0,53,12097,2.9,107,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+984,9,Female,1,1,0,0,1,114,14751,5.2,67,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+985,51,Female,1,1,1,0,1,367,10108,4.9,194,0,0,Typhoid,Ciprofloxacin (standard dose)
+986,29,Female,1,1,1,0,0,395,6409,2.6,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+987,78,Female,1,1,0,0,0,169,9873,1.4,127,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+988,40,Female,1,1,1,0,0,292,13443,3.1,149,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+989,41,Male,1,1,1,0,1,186,8051,3.5,196,0,0,Typhoid,Ciprofloxacin (standard dose)
+990,11,Female,1,0,1,0,0,296,10576,5.1,25,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+991,23,Male,1,1,0,1,1,94,2294,7.3,39,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+992,1,Male,1,0,1,0,1,195,3238,0.6,169,0,0,Typhoid,Azithromycin (pediatric dose)
+993,46,Male,1,1,1,0,1,225,10041,2.2,97,0,0,Typhoid,Ciprofloxacin (standard dose)
+994,21,Male,1,0,1,1,0,91,4816,1.8,107,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+995,36,Female,1,1,1,1,1,346,3098,4.2,153,0,0,Typhoid,Ciprofloxacin (standard dose)
+996,54,Male,1,1,0,1,0,138,3737,3.6,69,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+997,57,Female,1,1,1,0,0,267,4189,5.9,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+998,1,Female,1,1,1,0,0,277,4765,2.2,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+999,63,Male,1,1,1,1,0,347,3222,4.9,181,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1000,54,Female,1,0,1,1,1,340,13434,7.1,104,0,0,Typhoid,Ciprofloxacin (standard dose)
+1001,55,Male,1,1,0,0,0,116,8549,7.3,25,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1002,40,Male,1,1,1,1,0,300,14091,7.7,156,0,1,Typhoid,Ciprofloxacin (standard dose)
+1003,15,Female,1,0,1,0,1,90,14515,6.3,74,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1004,21,Female,1,1,1,1,0,148,2410,7.3,178,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1005,47,Male,0,1,1,1,1,355,13191,2.1,55,0,0,Typhoid,Ciprofloxacin (standard dose)
+1006,73,Female,1,1,1,1,0,391,4945,1.8,144,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1007,53,Female,1,0,1,1,0,128,10102,0.3,199,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1008,9,Female,1,1,1,1,1,350,6786,5.7,121,0,0,Typhoid,Azithromycin (pediatric dose)
+1009,74,Male,1,0,1,0,0,248,11069,7.5,74,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1010,52,Male,1,0,1,0,0,196,2786,1.7,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1011,57,Female,1,1,1,0,0,155,4109,5.2,36,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1012,26,Female,1,1,0,0,0,242,7446,6.0,142,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1013,41,Female,1,1,1,1,0,171,7835,7.4,140,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1014,35,Female,1,0,1,0,0,126,3986,5.3,117,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1015,63,Female,1,1,1,0,0,361,10126,7.8,146,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1016,25,Male,0,1,1,1,1,161,11070,3.0,198,0,0,Typhoid,Ciprofloxacin (standard dose)
+1017,75,Female,1,1,1,1,0,398,9300,3.0,124,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1018,38,Male,1,1,1,0,0,346,11799,4.5,72,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1019,2,Female,1,0,1,0,0,219,7709,3.3,79,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1020,7,Male,1,1,1,0,1,55,4403,0.3,72,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1021,34,Female,1,1,1,1,1,246,10262,5.9,172,0,0,Typhoid,Ciprofloxacin (standard dose)
+1022,17,Male,1,0,1,0,1,147,12502,6.1,90,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1023,43,Female,1,0,1,1,1,378,6401,6.1,33,0,0,Typhoid,Ciprofloxacin (standard dose)
+1024,59,Male,0,0,1,0,0,279,8701,3.0,142,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1025,51,Male,1,0,0,0,0,217,5295,4.3,118,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1026,54,Male,1,1,1,1,1,346,10953,3.1,121,0,0,Typhoid,Ciprofloxacin (standard dose)
+1027,24,Male,0,1,1,0,1,314,14875,0.4,132,0,0,Typhoid,Ciprofloxacin (standard dose)
+1028,25,Male,1,0,0,0,0,57,4121,4.6,93,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1029,71,Male,1,0,0,0,0,221,5582,1.3,98,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1030,52,Female,1,1,1,0,1,244,6197,0.9,186,0,0,Typhoid,Ciprofloxacin (standard dose)
+1031,70,Male,1,1,1,1,1,318,11821,6.1,132,0,0,Typhoid,Ciprofloxacin (standard dose)
+1032,33,Female,1,1,1,0,0,68,7700,0.4,163,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1033,49,Female,1,1,1,0,1,98,9232,7.7,24,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1034,29,Female,1,1,0,0,0,387,6288,4.3,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1035,63,Female,1,0,1,1,0,207,3085,7.9,38,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1036,22,Female,1,0,1,1,0,115,12649,0.7,190,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1037,26,Male,1,1,1,1,0,396,14587,4.8,69,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1038,28,Male,1,1,1,1,0,108,13458,3.0,118,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1039,49,Male,1,1,1,0,1,358,10645,6.8,141,0,0,Typhoid,Ciprofloxacin (standard dose)
+1040,71,Female,1,1,0,0,0,357,4621,3.1,194,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1041,49,Male,1,1,0,0,0,386,10810,2.3,139,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1042,20,Male,1,0,0,0,0,208,10828,6.9,180,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1043,63,Male,1,1,1,0,0,320,4348,3.2,107,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1044,61,Male,0,0,1,1,1,170,6874,0.4,22,0,1,Typhoid,Ciprofloxacin (standard dose)
+1045,49,Male,1,0,1,1,1,303,5036,3.3,171,0,0,Typhoid,Ciprofloxacin (standard dose)
+1046,71,Female,1,1,1,1,1,310,12441,5.3,152,0,0,Typhoid,Ciprofloxacin (standard dose)
+1047,1,Male,1,1,1,0,1,184,12913,2.3,89,0,0,Typhoid,Azithromycin (pediatric dose)
+1048,13,Female,1,1,1,1,0,323,4349,3.6,191,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1049,51,Female,1,1,1,1,0,105,7743,0.7,177,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1050,56,Female,1,0,0,1,1,380,6432,4.8,192,0,0,Typhoid,Ciprofloxacin (standard dose)
+1051,62,Female,1,0,1,0,1,145,8175,6.1,54,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1052,32,Female,0,1,1,0,1,163,12186,3.5,154,0,0,Typhoid,Ciprofloxacin (standard dose)
+1053,30,Male,0,1,1,0,1,77,9265,3.5,99,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1054,29,Male,1,1,1,0,1,355,8103,1.0,30,0,0,Typhoid,Ciprofloxacin (standard dose)
+1055,49,Male,1,1,1,1,0,51,13012,1.9,92,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1056,45,Female,1,1,1,0,0,261,9358,1.5,62,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1057,30,Male,1,1,1,0,1,117,11263,4.0,105,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1058,16,Male,0,0,1,1,1,177,4031,4.4,143,0,0,Typhoid,Ciprofloxacin (standard dose)
+1059,40,Female,1,1,1,1,0,382,3249,7.6,36,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1060,19,Female,1,1,1,0,0,73,11487,0.9,157,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1061,18,Female,0,0,1,1,0,302,8808,4.9,28,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1062,1,Female,1,1,1,0,0,279,5556,4.4,87,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1063,78,Male,1,1,1,0,1,225,10519,4.3,33,0,0,Typhoid,Ciprofloxacin (standard dose)
+1064,47,Female,1,1,1,0,0,270,10988,7.0,54,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1065,66,Female,1,0,1,1,0,85,7299,1.9,112,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1066,38,Male,1,1,1,1,0,51,13053,0.6,18,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1067,51,Male,1,0,1,0,1,323,14952,5.5,47,0,0,Typhoid,Ciprofloxacin (standard dose)
+1068,63,Female,1,1,0,1,0,226,12985,3.0,57,0,0,Typhoid,Ciprofloxacin (standard dose)
+1069,4,Male,1,0,0,0,0,313,5094,0.4,179,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1070,1,Female,1,0,1,1,0,235,4977,2.2,41,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1071,8,Female,1,1,1,0,0,64,2962,2.7,187,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1072,29,Male,1,1,1,0,0,328,7725,5.0,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1073,55,Male,1,0,1,1,0,243,7489,1.6,127,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1074,3,Female,1,0,0,1,1,247,3268,3.5,192,0,0,Typhoid,Azithromycin (pediatric dose)
+1075,32,Female,1,1,1,0,0,398,7279,4.0,131,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1076,10,Female,1,1,1,0,0,354,2372,3.8,138,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1077,74,Male,1,1,1,0,1,113,6380,7.8,109,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1078,34,Female,0,0,1,0,0,339,12760,0.7,77,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1079,55,Female,0,1,1,1,1,67,9617,7.6,148,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1080,32,Female,1,0,0,1,0,113,14934,4.8,138,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1081,50,Female,1,0,1,0,0,379,13885,6.4,130,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1082,7,Female,1,1,1,0,1,300,11796,3.6,109,0,0,Typhoid,Azithromycin (pediatric dose)
+1083,8,Male,1,1,1,1,1,66,8279,3.8,81,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1084,65,Female,1,1,1,0,0,190,2095,7.1,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1085,57,Female,0,1,1,1,0,357,6369,7.2,130,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1086,67,Female,1,1,1,0,0,369,5941,2.1,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1087,59,Female,1,1,1,1,1,294,9021,1.8,163,0,0,Typhoid,Ciprofloxacin (standard dose)
+1088,72,Male,1,1,1,1,1,339,11392,4.1,78,0,0,Typhoid,Ciprofloxacin (standard dose)
+1089,54,Male,1,0,1,1,0,136,5944,7.2,179,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1090,67,Male,1,0,1,1,0,248,7868,2.8,99,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1091,51,Female,1,1,1,0,0,210,7396,5.3,190,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1092,8,Female,1,1,1,1,0,189,10041,5.8,70,0,0,Typhoid,Azithromycin (pediatric dose)
+1093,34,Male,1,0,1,1,0,125,2131,6.3,186,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1094,35,Male,1,1,0,0,0,68,13307,4.6,155,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1095,78,Male,1,0,0,0,1,379,9290,3.4,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+1096,32,Female,1,1,1,0,1,99,11582,7.7,126,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1097,46,Female,1,0,1,0,1,281,8516,5.0,47,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1098,16,Male,1,1,1,0,0,344,11341,5.9,179,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1099,68,Male,1,1,1,1,0,61,13702,3.0,67,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1100,37,Male,0,0,0,0,1,384,7906,5.5,115,0,0,Typhoid,Ciprofloxacin (standard dose)
+1101,54,Female,1,1,1,1,0,64,13839,2.3,166,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1102,14,Female,1,1,1,0,1,77,2807,2.2,103,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1103,55,Female,1,1,1,0,0,341,2050,5.8,193,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1104,48,Male,1,1,0,0,0,370,13400,4.3,183,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1105,7,Male,1,1,1,0,0,299,7277,5.6,43,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1106,74,Female,1,0,1,0,0,147,2055,2.4,182,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1107,7,Male,0,1,1,0,1,352,5664,4.9,65,0,0,Typhoid,Azithromycin (pediatric dose)
+1108,33,Female,1,0,1,0,0,386,2743,3.7,64,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1109,23,Male,1,0,1,1,0,88,14730,4.9,125,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1110,19,Male,1,0,1,1,0,87,8030,2.5,50,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1111,19,Male,1,1,1,0,1,349,10131,5.8,123,0,0,Typhoid,Ciprofloxacin (standard dose)
+1112,36,Male,1,1,0,1,0,228,13068,6.5,74,0,0,Typhoid,Ciprofloxacin (standard dose)
+1113,29,Female,1,0,1,1,0,146,2079,2.3,160,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1114,60,Male,1,0,1,0,0,331,14664,2.6,34,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1115,2,Female,1,1,0,1,0,287,14132,5.4,147,0,0,Typhoid,Azithromycin (pediatric dose)
+1116,1,Female,0,0,0,1,0,213,4966,5.7,160,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1117,47,Female,0,0,1,0,1,146,5728,5.7,138,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1118,69,Male,1,0,1,0,0,306,6536,5.6,182,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1119,20,Female,1,1,1,0,0,358,2125,3.3,15,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1120,11,Female,1,1,1,0,1,311,7813,3.3,33,0,0,Typhoid,Azithromycin (pediatric dose)
+1121,2,Female,1,1,0,1,0,342,10410,2.3,101,0,0,Typhoid,Azithromycin (pediatric dose)
+1122,67,Male,1,1,0,0,0,307,2947,1.5,168,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1123,12,Male,1,1,1,1,0,298,14565,5.6,43,0,0,Typhoid,Ciprofloxacin (standard dose)
+1124,20,Female,1,1,0,1,0,294,2594,1.0,73,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1125,5,Male,1,1,1,1,1,300,7030,7.5,77,0,0,Typhoid,Azithromycin (pediatric dose)
+1126,37,Female,1,1,1,1,1,172,2140,6.7,112,0,0,Typhoid,Ciprofloxacin (standard dose)
+1127,38,Female,1,0,1,0,1,374,13085,6.9,62,0,0,Typhoid,Ciprofloxacin (standard dose)
+1128,9,Male,1,0,1,0,1,218,5055,7.3,76,0,0,Typhoid,Azithromycin (pediatric dose)
+1129,53,Female,1,1,0,1,0,224,11822,3.4,32,0,0,Typhoid,Ciprofloxacin (standard dose)
+1130,44,Male,1,1,1,0,0,318,11068,6.8,41,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1131,24,Male,1,1,0,0,0,253,6205,1.5,20,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1132,74,Female,1,1,1,1,0,374,7171,0.5,20,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1133,30,Male,0,1,1,1,1,115,9782,6.3,45,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1134,59,Male,0,0,1,0,1,364,4660,0.9,119,0,0,Typhoid,Ciprofloxacin (standard dose)
+1135,14,Female,1,1,1,1,0,373,8856,7.9,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1136,9,Female,1,1,0,1,0,108,8089,5.5,70,0,1,Malaria,Artesunate (adjust dose for renal function)
+1137,40,Male,1,1,1,0,0,268,13582,6.1,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1138,66,Male,1,1,1,0,0,315,7318,2.2,183,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1139,25,Female,1,1,1,1,0,190,12221,5.5,32,0,0,Typhoid,Ciprofloxacin (standard dose)
+1140,73,Male,1,0,0,0,0,285,4552,0.6,101,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1141,22,Male,1,1,1,0,1,267,5611,6.8,37,0,0,Typhoid,Ciprofloxacin (standard dose)
+1142,4,Male,1,0,0,0,1,64,10062,1.6,178,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1143,26,Male,1,1,1,1,0,351,3040,5.7,39,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1144,58,Male,1,1,1,0,0,187,10506,2.0,21,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1145,29,Male,1,1,1,0,0,281,9603,0.8,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1146,37,Male,1,1,1,0,1,138,13651,4.0,147,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1147,75,Female,1,1,1,1,1,126,6172,1.6,32,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1148,70,Female,1,1,1,0,1,185,13217,5.9,120,0,0,Typhoid,Ciprofloxacin (standard dose)
+1149,18,Female,1,1,0,1,0,159,4946,2.1,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1150,42,Female,1,1,1,1,1,350,5236,2.9,93,0,0,Typhoid,Ciprofloxacin (standard dose)
+1151,41,Female,1,1,0,0,0,140,5680,4.7,49,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1152,38,Male,1,1,1,1,0,239,6807,2.5,124,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1153,34,Male,1,0,1,1,0,122,13298,3.2,79,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1154,17,Male,1,1,1,1,0,222,3537,6.6,77,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1155,37,Male,1,1,1,0,1,84,5872,1.7,86,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1156,25,Female,1,0,1,1,0,259,3867,0.9,55,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1157,76,Male,1,0,1,1,0,347,3161,2.8,192,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1158,27,Male,1,0,0,1,0,182,5920,3.6,142,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1159,57,Female,1,1,1,0,0,332,7693,4.5,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1160,31,Male,1,1,1,1,0,247,5882,3.2,118,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1161,6,Male,1,1,1,0,0,81,12948,6.4,172,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1162,40,Female,1,0,1,0,0,185,12104,0.6,52,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1163,12,Male,1,1,1,0,0,297,9738,3.6,49,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1164,53,Male,1,0,1,1,1,390,10456,3.2,188,0,1,Typhoid,Ciprofloxacin (standard dose)
+1165,71,Male,1,1,0,0,0,195,14620,5.3,150,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1166,10,Male,1,1,1,1,0,383,8331,7.7,116,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1167,45,Male,1,0,1,1,0,192,7182,4.2,82,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1168,17,Female,1,1,1,0,1,283,11494,7.9,51,0,0,Typhoid,Ciprofloxacin (standard dose)
+1169,26,Female,1,0,1,1,1,93,11386,2.6,99,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1170,62,Female,1,1,1,0,0,81,3526,0.5,155,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1171,46,Female,1,1,0,0,0,280,10131,1.6,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1172,64,Female,0,1,1,1,1,77,13796,3.3,43,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1173,2,Female,1,0,0,1,1,209,6394,2.7,55,0,0,Typhoid,Azithromycin (pediatric dose)
+1174,54,Male,1,0,1,1,1,382,12440,1.0,70,0,1,Typhoid,Ciprofloxacin (standard dose)
+1175,65,Female,1,1,1,1,1,256,3158,3.6,30,0,0,Typhoid,Ciprofloxacin (standard dose)
+1176,51,Female,1,0,1,0,1,67,6367,2.9,154,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1177,53,Male,1,1,1,0,0,152,6630,1.2,80,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1178,36,Male,1,1,0,1,0,119,5513,2.6,161,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1179,26,Female,1,0,1,0,1,168,12270,7.1,172,0,0,Typhoid,Ciprofloxacin (standard dose)
+1180,29,Male,1,0,1,0,1,188,3144,2.6,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+1181,21,Female,0,1,1,1,0,209,2068,5.8,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1182,11,Male,1,1,1,0,1,281,5717,5.0,83,0,0,Typhoid,Azithromycin (pediatric dose)
+1183,40,Female,1,1,1,0,0,197,13200,3.6,37,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1184,11,Male,0,1,1,1,0,292,11018,2.1,173,0,0,Typhoid,Azithromycin (pediatric dose)
+1185,36,Male,1,1,0,1,1,84,11361,3.1,67,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1186,59,Female,1,0,1,1,0,374,11175,4.9,134,0,0,Typhoid,Ciprofloxacin (standard dose)
+1187,39,Female,1,1,0,1,0,288,14768,3.0,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+1188,54,Female,1,1,1,0,0,383,14169,2.0,142,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1189,55,Female,1,0,1,1,0,198,13526,1.2,63,0,0,Typhoid,Ciprofloxacin (standard dose)
+1190,24,Female,1,0,0,1,0,160,12532,7.1,191,0,0,Typhoid,Ciprofloxacin (standard dose)
+1191,22,Male,1,0,0,0,0,66,12207,3.7,168,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1192,69,Female,1,0,1,0,0,275,11644,5.1,27,1,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1193,56,Female,1,1,1,1,1,189,12325,4.1,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+1194,33,Male,1,1,0,1,1,193,11231,7.0,180,0,0,Typhoid,Ciprofloxacin (standard dose)
+1195,36,Male,1,0,0,1,0,309,6723,4.5,164,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1196,20,Female,1,1,1,1,1,266,6213,4.0,99,0,0,Typhoid,Ciprofloxacin (standard dose)
+1197,62,Male,1,1,1,1,0,211,8413,7.4,171,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1198,73,Male,0,1,1,1,0,141,5466,5.8,59,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1199,26,Female,0,1,0,1,0,223,5026,1.2,188,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1200,66,Male,1,0,1,0,1,380,8998,1.7,181,0,0,Typhoid,Ciprofloxacin (standard dose)
+1201,73,Male,1,1,0,1,1,254,14449,6.4,96,0,0,Typhoid,Ciprofloxacin (standard dose)
+1202,73,Female,1,1,0,0,0,202,4747,6.7,82,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1203,40,Female,1,0,1,1,0,152,9271,4.5,111,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1204,17,Male,1,0,1,1,0,251,14454,4.6,181,0,0,Typhoid,Ciprofloxacin (standard dose)
+1205,1,Male,1,0,1,1,0,329,14587,5.2,162,0,0,Typhoid,Azithromycin (pediatric dose)
+1206,61,Female,1,0,1,1,0,114,8171,3.7,91,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1207,43,Male,1,1,1,0,0,166,13687,5.5,49,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1208,42,Male,1,1,1,0,1,202,5855,1.1,150,0,1,Typhoid,Ciprofloxacin (standard dose)
+1209,25,Male,1,1,1,0,0,205,10753,7.7,66,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1210,39,Female,1,1,1,1,1,213,4203,6.1,54,0,0,Typhoid,Ciprofloxacin (standard dose)
+1211,35,Male,1,1,1,1,1,131,5419,5.2,135,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1212,3,Male,1,1,1,1,0,55,3144,2.7,127,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1213,44,Female,1,1,1,0,1,371,4699,1.5,125,0,0,Typhoid,Ciprofloxacin (standard dose)
+1214,51,Male,1,0,1,0,1,116,11743,3.5,50,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1215,12,Male,0,1,1,1,0,287,14213,5.4,148,0,0,Typhoid,Ciprofloxacin (standard dose)
+1216,19,Female,1,1,1,0,0,121,2560,5.2,84,0,1,Malaria,Artesunate (adjust dose for renal function)
+1217,44,Female,1,0,1,1,1,144,3187,3.2,87,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1218,59,Female,1,1,1,1,0,353,5133,5.0,30,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1219,49,Female,1,1,0,1,0,375,5411,6.6,188,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1220,61,Male,1,1,1,0,0,127,3689,0.5,52,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1221,17,Male,1,1,1,1,1,116,6407,3.8,32,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1222,74,Female,1,1,1,0,1,225,4423,6.1,26,0,1,Typhoid,Ciprofloxacin (standard dose)
+1223,57,Female,1,1,1,1,1,370,3369,4.5,68,0,0,Typhoid,Ciprofloxacin (standard dose)
+1224,55,Male,1,1,0,0,0,221,8007,5.3,189,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1225,47,Female,1,1,1,0,0,304,8728,4.3,15,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1226,12,Male,1,1,1,1,0,112,10772,7.9,157,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1227,62,Female,1,1,1,0,1,351,2976,0.7,125,0,0,Typhoid,Ciprofloxacin (standard dose)
+1228,8,Male,1,1,1,1,0,295,6272,4.1,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1229,21,Female,1,1,1,1,0,241,8497,1.0,143,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1230,70,Female,1,1,1,1,0,378,14801,1.5,107,0,0,Typhoid,Ciprofloxacin (standard dose)
+1231,72,Male,0,0,1,1,0,120,12548,3.2,154,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1232,25,Female,1,0,0,0,1,278,2118,1.5,138,0,0,Typhoid,Ciprofloxacin (standard dose)
+1233,12,Male,1,0,1,1,1,112,3542,7.7,170,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1234,15,Male,1,1,1,0,1,346,6862,7.6,53,0,0,Typhoid,Ciprofloxacin (standard dose)
+1235,59,Male,1,0,1,0,0,294,5043,2.9,179,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1236,26,Male,1,0,1,1,1,56,2972,5.2,74,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1237,26,Male,1,1,1,0,1,309,2915,4.4,173,0,0,Typhoid,Ciprofloxacin (standard dose)
+1238,47,Female,1,1,0,1,0,138,8621,6.6,111,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1239,32,Female,0,1,0,1,1,226,11629,5.1,118,0,0,Typhoid,Ciprofloxacin (standard dose)
+1240,10,Male,1,0,1,1,0,253,2586,0.3,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1241,16,Female,1,1,1,1,1,183,10542,6.2,124,0,0,Typhoid,Ciprofloxacin (standard dose)
+1242,71,Male,1,1,1,0,1,131,7625,6.1,43,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1243,17,Female,1,1,1,1,1,70,9354,4.2,103,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1244,23,Female,1,1,1,1,0,177,6591,7.3,133,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1245,26,Female,0,1,1,0,0,244,4562,7.3,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1246,7,Female,1,0,1,0,0,243,8839,4.3,65,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1247,14,Male,1,0,1,1,0,233,12062,5.0,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+1248,79,Male,1,0,0,0,1,296,10464,8.0,196,0,0,Typhoid,Ciprofloxacin (standard dose)
+1249,7,Female,1,1,0,0,1,373,4927,2.6,161,0,1,Typhoid,Azithromycin (pediatric dose)
+1250,9,Female,1,1,0,1,1,209,8195,2.8,72,0,0,Typhoid,Azithromycin (pediatric dose)
+1251,48,Male,1,1,0,1,0,243,14550,1.7,50,0,0,Typhoid,Ciprofloxacin (standard dose)
+1252,72,Female,1,0,0,1,1,159,13631,7.2,42,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1253,59,Male,1,1,1,1,1,115,8276,6.0,145,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1254,39,Male,1,1,1,1,1,303,13233,1.1,115,0,0,Typhoid,Ciprofloxacin (standard dose)
+1255,18,Male,1,1,1,0,0,332,14140,7.9,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1256,59,Female,1,1,0,0,0,109,11956,5.9,103,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1257,17,Male,1,0,1,0,0,167,6290,6.8,183,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1258,14,Female,1,1,1,1,1,93,7882,0.7,49,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1259,31,Male,0,1,0,0,1,259,8446,4.2,107,0,0,Typhoid,Ciprofloxacin (standard dose)
+1260,24,Female,1,0,1,0,1,85,7167,5.7,119,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1261,60,Female,1,0,0,1,0,68,11962,4.5,90,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1262,45,Female,1,1,1,0,0,140,3522,5.4,98,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1263,3,Male,1,1,1,0,1,350,11023,6.6,90,0,0,Typhoid,Azithromycin (pediatric dose)
+1264,37,Male,0,1,1,1,1,261,2561,3.2,64,0,0,Typhoid,Ciprofloxacin (standard dose)
+1265,43,Female,1,0,1,0,1,271,5540,6.8,114,0,0,Typhoid,Ciprofloxacin (standard dose)
+1266,40,Female,1,1,1,0,1,266,14328,1.6,172,0,0,Typhoid,Ciprofloxacin (standard dose)
+1267,55,Female,1,1,1,0,0,272,3479,2.4,86,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1268,39,Male,1,1,1,1,1,147,8677,0.6,129,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1269,15,Male,1,1,0,1,1,68,14658,3.1,91,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1270,4,Male,1,0,0,0,0,346,3205,3.2,135,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1271,25,Male,1,1,1,1,0,75,8660,6.5,68,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1272,13,Female,1,1,1,0,0,77,10848,5.3,85,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1273,33,Female,1,1,1,1,0,113,14132,3.7,99,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1274,16,Male,1,1,0,0,1,373,2589,5.3,116,0,0,Typhoid,Ciprofloxacin (standard dose)
+1275,42,Male,1,1,1,1,0,272,6326,0.7,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1276,66,Female,1,1,1,1,0,129,6904,1.7,193,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1277,55,Male,1,1,1,1,0,100,11563,5.1,42,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1278,42,Male,1,1,1,0,0,151,14766,5.2,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1279,34,Male,1,1,1,0,0,225,13943,6.3,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1280,30,Male,1,1,0,1,1,59,8421,3.4,169,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1281,13,Male,1,1,1,0,0,286,5759,5.9,41,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1282,13,Male,1,1,1,1,0,149,12292,5.6,91,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1283,18,Female,1,0,1,1,0,277,12076,7.7,64,0,0,Typhoid,Ciprofloxacin (standard dose)
+1284,32,Male,1,1,1,1,0,113,10939,2.0,171,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1285,39,Male,1,0,1,0,0,68,10655,4.5,181,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1286,46,Female,1,1,1,1,0,381,10945,4.9,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+1287,29,Female,1,1,1,1,1,367,7936,8.0,133,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1288,62,Female,1,1,1,1,1,190,10774,1.8,179,0,0,Typhoid,Ciprofloxacin (standard dose)
+1289,62,Male,1,1,1,0,0,74,4205,4.3,78,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1290,57,Female,1,1,1,0,0,277,6114,3.0,62,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1291,16,Male,1,1,1,0,1,138,14342,4.3,164,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1292,56,Male,1,0,1,0,1,141,6027,2.1,172,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1293,10,Male,1,1,1,1,0,91,6816,0.7,170,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1294,30,Female,1,0,0,1,1,344,9188,4.7,165,0,0,Typhoid,Ciprofloxacin (standard dose)
+1295,25,Female,1,1,1,0,1,130,13545,2.9,18,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1296,5,Female,1,1,0,1,1,156,4808,1.7,145,0,0,Typhoid,Azithromycin (pediatric dose)
+1297,65,Female,1,1,1,0,0,160,5603,2.8,75,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1298,49,Female,1,0,1,0,0,326,5913,0.7,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1299,3,Male,1,0,1,0,0,263,3419,7.6,18,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1300,45,Male,0,1,1,0,1,280,4167,4.8,79,0,0,Typhoid,Ciprofloxacin (standard dose)
+1301,14,Male,1,1,1,1,1,355,4144,6.6,154,0,0,Typhoid,Ciprofloxacin (standard dose)
+1302,30,Male,0,1,1,0,0,170,4167,3.6,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1303,68,Female,1,1,0,1,1,183,11752,7.3,176,0,0,Typhoid,Ciprofloxacin (standard dose)
+1304,18,Female,1,1,0,0,1,355,11368,4.0,138,0,0,Typhoid,Ciprofloxacin (standard dose)
+1305,62,Male,1,0,1,1,1,257,11460,4.7,107,0,0,Typhoid,Ciprofloxacin (standard dose)
+1306,37,Female,1,1,1,0,1,306,7891,4.1,45,0,0,Typhoid,Ciprofloxacin (standard dose)
+1307,25,Female,1,1,0,0,1,234,13779,5.9,85,0,1,Typhoid,Ciprofloxacin (standard dose)
+1308,48,Male,1,0,0,0,0,335,8536,4.7,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1309,65,Male,1,1,1,0,1,229,3166,2.4,196,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1310,53,Female,1,0,1,0,1,97,5575,1.4,16,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1311,79,Female,1,1,1,1,0,136,4841,5.0,175,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1312,73,Male,1,0,0,1,0,68,3870,4.1,64,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1313,15,Male,1,1,0,1,1,95,14121,1.0,149,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1314,49,Male,1,0,1,1,0,105,12459,3.3,160,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1315,68,Female,0,1,1,0,1,278,4886,4.3,193,0,0,Typhoid,Ciprofloxacin (standard dose)
+1316,12,Male,1,1,1,0,0,194,2159,6.7,22,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1317,59,Male,1,1,1,1,0,141,9243,0.9,69,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1318,37,Female,1,1,1,1,0,131,12850,3.0,57,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1319,61,Female,1,1,0,1,0,274,5763,6.6,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1320,43,Female,1,0,1,1,1,128,14926,5.3,73,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1321,70,Female,1,1,1,0,0,199,3055,2.5,23,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1322,39,Female,1,0,1,0,0,332,2333,6.8,82,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1323,56,Male,1,1,1,0,0,360,5596,4.1,181,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1324,63,Male,1,1,1,0,0,209,9607,4.1,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1325,46,Female,1,1,0,0,0,365,11083,7.8,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1326,11,Female,1,1,1,0,1,205,13179,7.6,137,0,0,Typhoid,Azithromycin (pediatric dose)
+1327,62,Female,1,0,1,1,0,205,14639,3.1,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+1328,77,Female,1,0,1,1,0,251,3362,1.4,37,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1329,25,Female,1,0,1,1,0,390,2925,2.8,36,1,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1330,71,Male,1,1,1,1,0,391,7519,0.5,168,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1331,52,Male,1,0,1,0,0,166,4443,0.5,154,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1332,4,Male,0,0,1,0,0,203,12769,3.3,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1333,59,Male,1,1,0,1,1,380,5980,7.5,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+1334,72,Female,1,1,1,0,1,168,9260,7.0,104,0,0,Typhoid,Ciprofloxacin (standard dose)
+1335,20,Male,0,1,0,0,1,248,12597,4.2,47,0,0,Typhoid,Ciprofloxacin (standard dose)
+1336,63,Female,1,1,1,0,0,312,3419,4.7,166,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1337,54,Female,1,0,1,0,0,233,13067,0.3,103,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1338,74,Female,1,1,1,1,0,197,2059,2.0,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1339,57,Male,1,1,1,0,1,215,4524,0.5,83,0,0,Typhoid,Ciprofloxacin (standard dose)
+1340,41,Female,0,0,1,1,1,124,5797,6.1,52,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1341,3,Male,1,0,0,1,0,285,12851,1.4,153,0,0,Typhoid,Azithromycin (pediatric dose)
+1342,6,Male,1,1,1,0,0,363,14288,7.0,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1343,5,Female,1,1,0,0,1,321,3578,5.3,78,0,0,Typhoid,Azithromycin (pediatric dose)
+1344,5,Female,1,0,1,0,1,228,14598,2.1,86,0,0,Typhoid,Azithromycin (pediatric dose)
+1345,54,Female,1,1,1,0,1,332,9201,1.5,34,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1346,47,Male,1,1,1,1,1,100,13297,5.1,48,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1347,49,Female,1,1,1,1,1,124,2707,7.2,125,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1348,9,Male,0,1,0,1,0,193,10165,5.8,56,0,0,Typhoid,Azithromycin (pediatric dose)
+1349,20,Female,0,1,0,0,1,392,7277,3.0,150,0,0,Typhoid,Ciprofloxacin (standard dose)
+1350,61,Female,1,1,1,1,1,237,3780,4.8,80,0,0,Typhoid,Ciprofloxacin (standard dose)
+1351,35,Male,1,1,1,1,1,172,4413,2.7,35,0,0,Typhoid,Ciprofloxacin (standard dose)
+1352,50,Male,0,1,0,0,0,381,13598,8.0,93,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1353,62,Male,1,1,1,1,0,300,9750,6.1,84,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1354,17,Male,0,1,1,0,0,345,4161,5.0,19,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1355,3,Male,1,1,0,1,0,372,13731,3.6,81,0,0,Typhoid,Azithromycin (pediatric dose)
+1356,32,Male,1,1,1,1,1,179,10800,5.1,185,0,0,Typhoid,Ciprofloxacin (standard dose)
+1357,13,Female,0,0,0,0,0,301,2308,2.9,30,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1358,73,Female,1,1,1,1,0,229,7439,0.5,113,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1359,68,Male,1,1,1,0,1,398,6307,3.3,87,0,0,Typhoid,Ciprofloxacin (standard dose)
+1360,14,Female,1,1,1,0,0,159,4364,7.5,49,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1361,11,Male,1,0,1,1,0,387,2184,5.1,97,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1362,56,Female,1,1,0,1,0,127,7324,0.9,185,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1363,67,Female,1,1,1,0,1,51,7483,7.1,124,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1364,29,Male,1,0,1,0,0,370,2245,2.4,53,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1365,9,Male,1,1,0,0,1,325,10430,2.2,24,0,0,Typhoid,Azithromycin (pediatric dose)
+1366,67,Male,1,0,1,0,0,339,10183,2.6,162,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1367,25,Female,1,0,1,1,1,346,7924,4.7,15,0,1,Typhoid,Ciprofloxacin (standard dose)
+1368,76,Male,0,1,1,1,0,218,2519,4.5,20,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1369,42,Female,1,1,1,1,0,289,5907,4.1,195,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1370,9,Male,1,1,1,0,0,72,2276,5.8,188,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1371,79,Female,1,0,1,1,0,343,14220,2.7,80,0,0,Typhoid,Ciprofloxacin (standard dose)
+1372,40,Female,1,1,1,0,0,221,7101,6.3,52,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1373,25,Male,1,0,1,1,0,372,14501,1.6,175,0,0,Typhoid,Ciprofloxacin (standard dose)
+1374,5,Female,1,0,1,1,0,367,10797,6.3,81,0,0,Typhoid,Azithromycin (pediatric dose)
+1375,11,Female,1,0,1,1,0,335,6573,5.4,114,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1376,59,Male,0,1,1,0,0,392,6603,5.6,91,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1377,79,Female,1,1,1,0,0,242,6053,4.0,49,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1378,38,Male,1,1,1,0,1,218,8812,5.4,59,0,1,Typhoid,Ciprofloxacin (standard dose)
+1379,72,Male,1,1,1,1,1,167,12904,0.9,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+1380,5,Male,0,0,1,0,0,55,8073,6.9,82,0,1,Malaria,Artesunate (adjust dose for renal function)
+1381,48,Male,1,1,1,0,0,380,2141,0.7,31,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1382,18,Female,1,1,1,0,1,181,13853,1.4,19,0,0,Typhoid,Ciprofloxacin (standard dose)
+1383,70,Female,0,1,1,1,0,142,12561,4.7,71,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1384,37,Female,1,0,0,0,1,300,3717,6.0,109,0,0,Typhoid,Ciprofloxacin (standard dose)
+1385,60,Male,1,1,1,1,0,59,14748,0.9,182,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1386,48,Female,1,1,1,1,1,100,14957,7.4,44,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1387,77,Female,1,1,1,1,0,398,9313,7.8,184,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1388,28,Male,1,1,1,0,1,343,13619,5.0,21,0,0,Typhoid,Ciprofloxacin (standard dose)
+1389,69,Male,1,0,0,0,0,178,12516,4.0,138,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1390,77,Female,1,1,1,0,1,298,12036,6.0,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+1391,40,Male,1,0,1,0,0,151,7714,2.8,161,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1392,45,Male,1,1,0,0,0,386,2399,4.1,183,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1393,62,Male,1,1,1,1,1,132,6763,7.4,176,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1394,58,Male,1,0,1,0,0,240,12755,7.7,164,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1395,67,Female,1,1,1,1,1,192,11714,7.4,66,0,0,Typhoid,Ciprofloxacin (standard dose)
+1396,56,Male,1,1,1,0,0,286,11526,2.3,20,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1397,40,Male,1,0,1,1,1,336,12815,2.1,123,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1398,40,Male,1,1,1,1,0,326,8255,2.6,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1399,77,Male,0,0,0,1,1,340,2238,3.7,167,0,1,Typhoid,Ciprofloxacin (standard dose)
+1400,33,Male,0,1,1,1,1,218,5215,2.7,80,0,0,Typhoid,Ciprofloxacin (standard dose)
+1401,6,Male,1,1,1,1,0,193,9541,3.2,24,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1402,19,Male,1,1,1,1,1,233,5647,5.1,40,0,0,Typhoid,Ciprofloxacin (standard dose)
+1403,40,Male,1,1,1,0,1,94,7408,6.2,147,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1404,59,Female,1,1,1,1,0,292,11808,6.0,82,0,0,Typhoid,Ciprofloxacin (standard dose)
+1405,59,Male,1,1,1,0,1,364,8340,6.6,112,0,0,Typhoid,Ciprofloxacin (standard dose)
+1406,48,Female,1,0,1,0,0,317,4429,0.5,85,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1407,41,Male,1,1,1,0,1,302,5652,0.7,64,0,0,Typhoid,Ciprofloxacin (standard dose)
+1408,13,Male,1,1,1,0,0,338,11913,6.4,31,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1409,45,Male,1,0,1,0,0,261,8307,4.4,25,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1410,53,Male,1,1,1,0,0,226,11464,4.8,67,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1411,42,Female,1,1,1,0,0,70,13331,0.7,64,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1412,63,Male,1,1,1,1,1,365,7140,2.3,150,0,0,Typhoid,Ciprofloxacin (standard dose)
+1413,27,Male,1,0,1,0,1,101,4878,5.2,138,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1414,38,Female,1,0,1,1,0,282,3535,6.9,76,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1415,60,Female,1,0,1,0,0,172,10727,7.4,90,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1416,7,Male,1,1,1,1,1,149,8254,4.2,137,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1417,5,Female,1,0,1,1,0,263,2948,4.5,104,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1418,45,Female,1,1,1,1,0,376,12834,6.7,43,0,0,Typhoid,Ciprofloxacin (standard dose)
+1419,58,Female,1,0,1,1,0,184,5941,4.4,116,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1420,31,Male,1,1,1,0,0,367,11213,4.3,115,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1421,23,Male,1,1,1,1,0,267,8603,7.3,124,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1422,42,Male,0,1,1,1,1,137,10625,6.4,186,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1423,10,Female,1,0,0,1,0,329,3403,7.3,123,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1424,32,Male,1,1,1,1,1,89,9819,2.0,187,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1425,53,Female,1,0,0,0,0,289,5511,4.3,43,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1426,30,Male,1,1,1,1,0,381,4935,6.8,73,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1427,39,Male,1,1,1,0,1,185,6878,1.2,157,0,0,Typhoid,Ciprofloxacin (standard dose)
+1428,31,Female,1,0,1,1,0,231,9506,6.4,84,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1429,2,Male,1,1,1,0,0,314,9591,1.7,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1430,78,Female,1,1,1,1,1,308,14456,6.5,58,0,0,Typhoid,Ciprofloxacin (standard dose)
+1431,77,Female,1,0,1,0,0,231,14996,5.0,178,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1432,12,Male,1,1,0,0,1,70,7060,1.8,98,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1433,39,Female,1,0,1,1,0,245,5333,3.9,135,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1434,66,Male,1,1,1,1,1,261,3602,5.6,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+1435,13,Male,1,1,0,1,0,65,10420,5.2,131,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1436,46,Female,1,0,1,0,0,251,14714,3.6,78,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1437,27,Male,1,1,0,0,1,267,14409,7.2,113,0,0,Typhoid,Ciprofloxacin (standard dose)
+1438,17,Female,1,1,1,1,1,142,4196,4.3,52,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1439,60,Male,1,1,0,1,0,182,13091,4.2,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+1440,64,Male,1,1,0,1,0,188,2110,0.8,41,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1441,35,Male,1,1,0,0,0,206,11436,7.4,31,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1442,70,Male,1,1,1,1,1,384,8023,1.7,77,0,0,Typhoid,Ciprofloxacin (standard dose)
+1443,30,Male,1,1,1,0,1,119,6159,4.4,25,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1444,71,Female,1,1,1,1,1,353,12877,6.5,78,0,0,Typhoid,Ciprofloxacin (standard dose)
+1445,74,Female,0,1,1,0,0,64,13993,2.0,53,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1446,63,Female,1,1,1,0,1,284,5867,4.4,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+1447,28,Female,0,1,1,1,0,261,11569,2.2,129,0,1,Typhoid,Ciprofloxacin (standard dose)
+1448,60,Female,1,1,1,1,0,339,9641,6.1,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1449,79,Female,1,1,1,0,0,109,7004,4.6,171,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1450,37,Male,1,1,1,0,1,301,11963,6.9,59,0,0,Typhoid,Ciprofloxacin (standard dose)
+1451,22,Male,1,1,1,0,1,51,10204,7.2,102,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1452,68,Female,1,1,1,1,0,285,9077,5.3,94,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1453,20,Female,1,1,0,0,1,385,14526,5.9,173,0,0,Typhoid,Ciprofloxacin (standard dose)
+1454,68,Male,1,0,1,0,1,68,5261,4.5,191,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1455,64,Male,1,1,0,1,0,98,2662,3.3,23,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1456,17,Male,1,1,1,1,0,127,13284,5.3,169,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1457,12,Female,1,1,1,1,1,77,10885,7.3,198,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1458,22,Female,1,0,1,1,1,97,5390,3.5,119,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1459,17,Female,1,0,1,1,0,145,11373,2.7,139,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1460,10,Male,1,1,1,1,0,214,5018,3.3,92,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1461,65,Male,1,1,1,1,0,225,11696,3.7,59,0,0,Typhoid,Ciprofloxacin (standard dose)
+1462,22,Female,1,0,1,1,0,122,3902,0.9,185,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1463,50,Female,1,1,1,0,1,78,6171,4.1,122,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1464,14,Male,1,1,1,1,0,206,2328,4.1,164,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1465,64,Male,1,0,1,0,1,363,11631,4.8,113,0,1,Typhoid,Ciprofloxacin (standard dose)
+1466,47,Male,1,1,1,0,0,353,8295,3.1,175,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1467,29,Male,1,1,1,0,0,328,5846,5.0,41,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1468,76,Female,1,1,1,0,0,332,14359,7.1,54,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1469,36,Male,1,1,1,1,1,56,2224,7.7,40,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1470,52,Male,1,1,1,1,0,354,4520,4.8,97,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1471,76,Male,1,1,0,1,1,231,10064,0.6,187,0,0,Typhoid,Ciprofloxacin (standard dose)
+1472,7,Female,1,1,1,1,0,158,5714,7.8,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1473,29,Female,1,0,0,0,0,373,4407,5.7,40,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1474,11,Male,1,0,1,0,0,255,8683,2.9,84,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1475,33,Male,0,1,1,1,0,283,2810,1.4,81,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1476,6,Male,1,1,1,1,1,236,8752,1.4,20,0,0,Typhoid,Azithromycin (pediatric dose)
+1477,79,Female,1,0,1,0,0,378,5117,1.6,42,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1478,32,Female,1,1,0,1,1,57,6773,0.7,27,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1479,51,Female,0,0,1,0,0,102,5290,7.2,77,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1480,75,Male,1,1,1,0,0,248,14578,4.5,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1481,58,Female,1,1,1,0,0,186,4251,5.7,143,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1482,26,Male,1,1,1,0,0,308,6661,6.7,54,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1483,46,Male,1,1,1,1,1,383,12721,6.4,179,0,0,Typhoid,Ciprofloxacin (standard dose)
+1484,29,Male,1,0,1,1,1,221,6606,7.1,45,0,0,Typhoid,Ciprofloxacin (standard dose)
+1485,4,Female,1,1,1,0,0,135,11115,7.7,31,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1486,13,Male,0,0,0,1,0,95,8421,3.7,151,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1487,39,Female,0,1,0,1,1,395,5052,7.6,123,0,0,Typhoid,Ciprofloxacin (standard dose)
+1488,15,Female,1,0,1,0,1,235,10207,5.9,78,0,0,Typhoid,Ciprofloxacin (standard dose)
+1489,29,Male,0,1,1,0,1,205,13788,0.8,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+1490,29,Male,1,1,1,1,0,58,12595,5.5,155,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1491,75,Female,1,1,1,1,0,164,6451,5.6,179,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1492,32,Male,1,1,1,1,1,203,6925,7.3,156,0,0,Typhoid,Ciprofloxacin (standard dose)
+1493,2,Female,1,1,0,0,1,179,14202,3.2,39,0,0,Typhoid,Azithromycin (pediatric dose)
+1494,47,Male,1,0,1,1,0,380,4646,4.8,136,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1495,78,Female,1,0,1,0,1,130,11293,0.4,92,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1496,22,Female,1,1,0,0,1,339,13167,2.9,71,0,0,Typhoid,Ciprofloxacin (standard dose)
+1497,75,Female,0,0,1,1,0,196,11282,0.8,85,0,0,Typhoid,Ciprofloxacin (standard dose)
+1498,27,Female,1,0,1,0,0,344,4906,4.3,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1499,67,Male,1,1,1,0,0,318,3746,6.6,127,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1500,56,Male,1,1,1,0,0,182,6309,1.9,114,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1501,21,Female,1,1,1,0,1,99,11912,4.4,184,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1502,47,Female,0,1,1,1,0,72,2448,1.9,184,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1503,59,Male,0,1,1,0,1,137,5012,1.2,61,0,1,Typhoid,Ciprofloxacin (standard dose)
+1504,6,Male,1,0,1,0,1,161,13696,4.2,130,0,0,Typhoid,Azithromycin (pediatric dose)
+1505,19,Male,1,1,1,0,0,160,3568,0.9,186,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1506,57,Male,1,1,1,0,0,121,13378,4.8,183,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1507,69,Male,1,1,1,1,1,203,5491,0.5,145,0,0,Typhoid,Ciprofloxacin (standard dose)
+1508,3,Male,1,0,0,0,1,106,12738,1.1,104,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1509,1,Female,1,1,1,1,1,306,14997,4.5,125,0,0,Typhoid,Azithromycin (pediatric dose)
+1510,58,Male,1,0,1,0,0,205,14667,4.9,104,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1511,38,Male,1,0,1,0,0,162,9310,0.5,143,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1512,15,Female,1,0,0,1,0,367,8883,4.7,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1513,34,Male,1,1,1,1,1,96,7984,6.8,149,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1514,61,Male,1,1,1,0,0,287,11239,5.9,26,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1515,35,Male,1,1,0,1,1,383,14826,1.3,180,0,0,Typhoid,Ciprofloxacin (standard dose)
+1516,64,Male,1,1,0,0,0,155,9088,4.9,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1517,25,Male,1,1,1,1,1,236,14822,5.5,120,0,0,Typhoid,Ciprofloxacin (standard dose)
+1518,24,Female,1,0,1,1,1,208,6768,0.6,136,0,0,Typhoid,Ciprofloxacin (standard dose)
+1519,12,Male,0,0,1,1,0,247,3064,6.9,67,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1520,18,Female,1,1,1,1,1,226,5821,7.3,174,0,0,Typhoid,Ciprofloxacin (standard dose)
+1521,15,Female,1,1,1,0,0,310,10759,6.8,114,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1522,27,Male,1,1,1,1,0,336,3436,6.6,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1523,72,Female,1,0,1,0,0,342,14702,6.0,193,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1524,60,Male,1,0,1,0,0,384,14736,5.2,51,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1525,46,Female,0,0,0,0,0,192,14897,5.5,133,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1526,17,Female,1,1,1,0,1,357,12897,6.5,73,0,0,Typhoid,Ciprofloxacin (standard dose)
+1527,53,Male,1,1,1,1,1,246,8097,5.4,68,0,0,Typhoid,Ciprofloxacin (standard dose)
+1528,8,Male,1,1,1,1,0,274,4483,2.8,160,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1529,79,Male,1,1,1,1,1,92,9719,3.2,15,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1530,27,Male,1,1,0,0,1,200,6800,7.2,163,0,0,Typhoid,Ciprofloxacin (standard dose)
+1531,46,Male,1,1,1,0,1,345,8382,0.4,42,0,0,Typhoid,Ciprofloxacin (standard dose)
+1532,50,Female,0,0,1,1,1,112,6829,5.7,126,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1533,71,Female,1,1,1,0,0,179,13971,7.7,30,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1534,3,Female,1,1,1,1,0,304,8153,5.7,190,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1535,64,Female,1,0,0,1,1,392,4794,8.0,42,0,0,Typhoid,Ciprofloxacin (standard dose)
+1536,44,Female,1,1,1,1,0,263,12052,5.6,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+1537,53,Female,1,1,1,1,0,122,13528,0.6,126,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1538,24,Female,1,1,1,1,0,153,9612,6.7,143,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1539,60,Male,1,1,1,0,0,207,12082,2.5,130,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1540,3,Male,1,1,1,1,0,321,14483,3.7,184,0,1,Typhoid,Azithromycin (pediatric dose)
+1541,20,Female,0,1,1,0,0,364,3097,2.7,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1542,46,Female,1,0,0,0,0,287,3638,2.4,84,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1543,15,Male,1,0,1,0,1,352,11850,3.6,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+1544,25,Male,1,0,1,1,0,207,11317,3.2,17,0,0,Typhoid,Ciprofloxacin (standard dose)
+1545,78,Male,0,0,0,0,0,158,10455,5.2,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1546,71,Male,1,1,1,0,0,58,13184,6.6,58,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1547,17,Female,1,1,1,0,0,370,2160,2.6,169,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1548,9,Male,1,0,1,1,0,108,11448,1.9,193,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1549,38,Female,1,1,1,1,0,241,7906,5.4,38,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1550,48,Female,1,0,1,1,0,185,10502,5.5,162,0,0,Typhoid,Ciprofloxacin (standard dose)
+1551,60,Female,0,1,0,1,1,300,10418,7.2,174,0,0,Typhoid,Ciprofloxacin (standard dose)
+1552,63,Male,1,0,1,0,0,195,10464,0.4,113,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1553,2,Male,1,1,1,0,0,396,9081,6.9,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1554,72,Female,1,0,1,1,0,107,6412,4.3,126,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1555,11,Female,1,1,1,0,1,226,12114,5.1,185,0,0,Typhoid,Azithromycin (pediatric dose)
+1556,64,Female,1,1,0,0,1,337,5157,1.0,162,0,0,Typhoid,Ciprofloxacin (standard dose)
+1557,77,Male,0,1,1,0,1,294,4338,3.6,137,0,0,Typhoid,Ciprofloxacin (standard dose)
+1558,72,Female,1,0,1,0,0,97,7588,2.1,126,0,1,Malaria,Artesunate (adjust dose for renal function)
+1559,21,Male,0,0,0,0,0,350,3601,2.3,144,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1560,18,Female,1,0,1,1,0,149,7888,4.2,82,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1561,64,Female,1,1,1,0,1,262,5718,6.6,105,0,0,Typhoid,Ciprofloxacin (standard dose)
+1562,38,Female,1,0,1,1,0,351,7546,6.0,74,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1563,32,Male,1,1,1,0,1,214,12614,4.9,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+1564,11,Male,1,1,1,0,1,175,3925,4.5,138,0,0,Typhoid,Azithromycin (pediatric dose)
+1565,45,Female,1,1,1,0,1,351,10758,3.6,110,0,0,Typhoid,Ciprofloxacin (standard dose)
+1566,33,Male,1,1,1,1,0,170,4915,7.8,159,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1567,41,Female,1,0,1,0,1,137,8898,4.6,143,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1568,8,Male,1,0,0,1,0,266,10443,2.3,47,0,0,Typhoid,Azithromycin (pediatric dose)
+1569,11,Male,1,1,0,1,0,110,7652,2.1,44,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1570,51,Male,1,1,0,1,0,351,12546,5.0,19,0,0,Typhoid,Ciprofloxacin (standard dose)
+1571,41,Female,1,0,0,0,1,228,5501,4.3,132,0,0,Typhoid,Ciprofloxacin (standard dose)
+1572,17,Male,1,0,0,0,0,239,14962,0.4,154,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1573,76,Male,1,1,1,0,0,212,12503,6.7,174,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1574,46,Female,1,0,1,1,0,130,12307,5.7,52,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1575,32,Female,1,1,0,0,1,219,9274,5.4,31,0,0,Typhoid,Ciprofloxacin (standard dose)
+1576,79,Female,1,1,1,1,1,350,3602,0.8,123,0,0,Typhoid,Ciprofloxacin (standard dose)
+1577,54,Female,1,0,1,1,1,245,13462,3.1,54,0,0,Typhoid,Ciprofloxacin (standard dose)
+1578,20,Male,1,0,1,0,0,252,9359,7.5,166,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1579,33,Male,1,0,1,0,0,96,2513,6.9,154,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1580,74,Male,1,1,1,1,0,207,10633,2.5,125,0,0,Typhoid,Ciprofloxacin (standard dose)
+1581,40,Male,1,1,1,0,0,243,10192,1.5,142,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1582,32,Male,1,1,1,0,1,328,8501,3.8,109,0,0,Typhoid,Ciprofloxacin (standard dose)
+1583,2,Female,1,1,1,1,0,366,2902,3.0,161,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1584,33,Male,1,1,1,0,0,318,7719,5.6,43,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1585,77,Male,1,0,1,1,0,248,11412,7.7,194,0,0,Typhoid,Ciprofloxacin (standard dose)
+1586,30,Male,0,0,1,1,1,273,10148,3.1,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+1587,33,Female,1,1,1,1,0,312,4321,0.8,87,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1588,77,Female,1,0,1,0,0,215,2855,7.2,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1589,26,Male,1,0,0,0,1,229,3017,0.6,74,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1590,22,Female,1,1,0,1,0,241,7279,7.6,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1591,66,Female,1,1,1,0,1,265,12412,5.4,89,0,0,Typhoid,Ciprofloxacin (standard dose)
+1592,38,Female,1,1,1,0,0,333,9712,7.6,133,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1593,46,Female,1,1,1,0,1,156,6680,1.8,162,0,0,Typhoid,Ciprofloxacin (standard dose)
+1594,15,Female,1,0,1,0,0,147,13696,0.6,127,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1595,44,Female,1,1,1,0,0,279,9072,4.1,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1596,49,Female,1,0,0,1,1,306,8624,3.8,128,0,0,Typhoid,Ciprofloxacin (standard dose)
+1597,75,Male,1,1,0,0,0,92,14742,2.9,117,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1598,61,Male,0,1,1,0,0,291,2195,7.7,94,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1599,67,Female,0,0,0,1,0,91,6694,6.6,77,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1600,6,Male,1,1,0,1,1,144,11524,5.4,71,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1601,9,Male,1,0,1,0,0,303,6651,1.6,43,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1602,6,Female,1,1,0,0,1,237,8991,6.0,143,0,0,Typhoid,Azithromycin (pediatric dose)
+1603,73,Male,1,1,1,1,1,356,11709,5.9,138,0,0,Typhoid,Ciprofloxacin (standard dose)
+1604,32,Female,1,1,1,1,1,216,14726,3.6,73,0,0,Typhoid,Ciprofloxacin (standard dose)
+1605,41,Female,1,1,1,1,0,320,4697,7.4,100,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1606,76,Female,0,0,1,1,0,174,14646,1.6,85,0,0,Typhoid,Ciprofloxacin (standard dose)
+1607,8,Male,1,1,1,0,1,210,13299,2.4,103,0,0,Typhoid,Azithromycin (pediatric dose)
+1608,72,Male,1,1,1,1,0,136,3057,0.8,112,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1609,50,Male,1,0,1,0,0,358,7207,6.4,58,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1610,62,Male,1,1,1,1,0,275,12897,5.1,190,0,0,Typhoid,Ciprofloxacin (standard dose)
+1611,62,Female,1,1,0,1,0,194,12255,2.7,130,0,0,Typhoid,Ciprofloxacin (standard dose)
+1612,7,Female,1,0,0,1,0,394,4792,1.6,89,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1613,75,Male,1,1,1,0,0,297,2420,0.6,157,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1614,4,Female,1,0,1,0,1,55,14840,1.6,177,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1615,6,Female,1,1,1,1,0,80,4814,3.8,37,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1616,58,Male,1,0,1,1,0,246,4840,2.2,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1617,22,Female,1,1,0,1,0,281,3031,2.3,59,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1618,26,Male,1,1,1,0,0,345,9639,7.0,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1619,3,Female,1,1,1,0,0,374,3491,4.3,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1620,41,Male,1,1,1,1,1,184,6975,5.9,48,0,0,Typhoid,Ciprofloxacin (standard dose)
+1621,60,Female,1,1,1,0,1,62,12077,0.6,180,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1622,14,Female,1,1,1,1,0,53,6947,3.1,84,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1623,75,Male,1,0,1,0,0,227,2509,4.0,122,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1624,12,Male,0,1,0,1,0,283,3859,1.7,147,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1625,12,Male,1,1,1,1,1,308,7061,1.2,140,0,0,Typhoid,Ciprofloxacin (standard dose)
+1626,13,Male,0,1,1,1,1,189,3858,7.0,182,0,0,Typhoid,Ciprofloxacin (standard dose)
+1627,25,Female,1,1,1,0,1,114,11105,7.5,35,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1628,45,Female,1,1,1,1,0,332,7607,0.9,170,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1629,19,Male,1,1,0,0,1,355,4065,3.0,145,0,0,Typhoid,Ciprofloxacin (standard dose)
+1630,55,Female,1,1,1,1,0,254,4966,7.7,37,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1631,45,Male,1,0,1,0,0,66,8773,0.9,33,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1632,8,Male,1,1,0,0,1,249,14029,5.3,64,0,0,Typhoid,Azithromycin (pediatric dose)
+1633,53,Female,1,1,1,0,1,81,9892,7.8,34,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1634,55,Female,1,1,1,0,0,261,11788,7.8,130,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1635,32,Male,1,1,1,1,0,322,6442,3.9,106,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1636,51,Male,1,0,1,0,0,339,11247,1.6,107,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1637,44,Male,1,1,1,1,0,340,11215,1.9,97,0,0,Typhoid,Ciprofloxacin (standard dose)
+1638,70,Female,1,1,1,1,0,283,5204,7.1,67,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1639,18,Female,1,0,1,0,1,231,2575,7.3,137,0,0,Typhoid,Ciprofloxacin (standard dose)
+1640,22,Female,1,1,1,1,1,195,2198,5.0,99,0,0,Typhoid,Ciprofloxacin (standard dose)
+1641,37,Female,0,0,1,0,1,99,9423,6.2,96,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1642,56,Male,1,1,0,0,1,152,3365,6.0,23,0,0,Typhoid,Ciprofloxacin (standard dose)
+1643,59,Male,1,0,1,0,0,82,9834,5.4,18,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1644,3,Male,1,1,1,1,1,138,3998,6.7,183,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1645,28,Male,1,1,1,0,0,390,7350,5.6,39,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1646,74,Male,1,1,1,1,0,364,8444,4.4,48,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1647,35,Male,1,1,1,1,0,290,3016,2.1,87,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1648,61,Female,1,1,1,1,0,315,5618,6.0,151,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1649,54,Female,1,0,1,0,1,272,2025,3.9,96,0,1,Typhoid,Ciprofloxacin (standard dose)
+1650,63,Male,1,0,0,1,1,285,11750,2.6,155,0,0,Typhoid,Ciprofloxacin (standard dose)
+1651,79,Male,1,1,0,1,0,202,5724,6.5,151,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1652,7,Female,1,0,1,1,1,106,5458,5.7,18,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1653,76,Female,1,1,0,1,0,371,13548,7.5,176,0,0,Typhoid,Ciprofloxacin (standard dose)
+1654,49,Female,1,1,1,1,1,161,8593,1.6,21,0,0,Typhoid,Ciprofloxacin (standard dose)
+1655,31,Female,1,1,0,0,0,64,12559,5.3,29,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1656,58,Male,1,1,1,0,0,318,10662,2.2,52,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1657,61,Male,0,0,1,0,0,163,12659,7.3,105,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1658,24,Male,1,1,1,0,1,301,9280,1.1,66,0,0,Typhoid,Ciprofloxacin (standard dose)
+1659,20,Male,1,1,1,0,0,191,10069,5.4,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1660,37,Male,1,1,1,0,1,163,6746,6.4,114,0,0,Typhoid,Ciprofloxacin (standard dose)
+1661,4,Female,1,1,0,0,0,339,9589,3.0,21,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1662,20,Male,1,0,0,1,1,74,11077,7.6,121,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1663,60,Female,1,1,1,0,1,359,8978,6.9,59,0,0,Typhoid,Ciprofloxacin (standard dose)
+1664,24,Male,1,1,1,1,0,304,11067,2.6,73,0,0,Typhoid,Ciprofloxacin (standard dose)
+1665,50,Male,1,1,1,0,0,317,11133,0.4,136,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1666,49,Male,1,0,1,1,1,175,5041,2.6,35,0,0,Typhoid,Ciprofloxacin (standard dose)
+1667,51,Male,1,1,1,1,1,299,9765,2.5,170,0,0,Typhoid,Ciprofloxacin (standard dose)
+1668,36,Male,1,1,1,0,1,336,7404,7.2,17,0,1,Typhoid,Ciprofloxacin (standard dose)
+1669,66,Female,1,0,0,0,0,383,2571,7.7,156,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1670,79,Female,1,1,1,0,0,102,14341,0.8,16,0,1,Malaria,Artesunate (adjust dose for renal function)
+1671,34,Female,1,1,1,0,1,92,10796,3.9,43,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1672,36,Male,1,1,1,1,0,215,14612,4.5,160,0,0,Typhoid,Ciprofloxacin (standard dose)
+1673,6,Male,0,1,1,1,0,91,13721,1.0,51,0,0,Typhoid,Azithromycin (pediatric dose)
+1674,39,Female,1,0,1,0,0,225,6980,3.2,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1675,42,Male,1,1,1,0,1,116,14552,2.7,59,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1676,58,Male,1,1,1,0,1,115,10573,4.4,166,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1677,12,Female,1,1,0,0,0,132,3236,5.4,134,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1678,3,Male,1,1,0,1,0,399,4380,5.7,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1679,18,Female,1,1,1,0,0,154,9177,1.4,154,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1680,40,Male,1,0,1,1,0,336,13971,6.6,67,0,0,Typhoid,Ciprofloxacin (standard dose)
+1681,21,Female,0,1,1,0,0,235,12297,5.5,59,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1682,15,Male,1,1,0,0,1,333,3517,7.1,46,0,0,Typhoid,Ciprofloxacin (standard dose)
+1683,26,Male,1,1,0,1,0,53,3533,3.8,32,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1684,8,Female,1,1,1,0,0,187,7887,7.2,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1685,42,Male,1,1,1,1,1,228,13486,7.0,146,0,0,Typhoid,Ciprofloxacin (standard dose)
+1686,44,Male,1,1,1,1,0,286,13632,3.7,37,0,0,Typhoid,Ciprofloxacin (standard dose)
+1687,14,Female,1,0,1,0,0,67,9859,3.2,76,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1688,78,Male,1,1,0,0,0,352,5489,7.5,68,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1689,2,Female,1,1,1,1,0,58,14137,5.8,197,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1690,37,Male,0,1,1,1,1,78,6642,7.4,83,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1691,69,Male,1,1,1,1,0,193,11062,6.4,182,0,0,Typhoid,Ciprofloxacin (standard dose)
+1692,38,Male,1,1,1,0,0,397,4150,5.0,28,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1693,41,Male,1,1,1,1,1,198,13424,1.2,112,0,0,Typhoid,Ciprofloxacin (standard dose)
+1694,62,Female,1,1,0,0,1,113,7319,2.5,42,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1695,60,Male,0,1,1,1,0,236,13423,7.8,109,0,0,Typhoid,Ciprofloxacin (standard dose)
+1696,14,Female,1,1,0,1,0,276,5766,2.8,85,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1697,2,Male,1,1,1,0,1,167,6960,1.0,81,0,0,Typhoid,Azithromycin (pediatric dose)
+1698,70,Male,1,1,1,1,0,303,13399,5.7,171,0,0,Typhoid,Ciprofloxacin (standard dose)
+1699,17,Male,1,1,1,0,1,80,8061,6.0,114,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1700,28,Male,1,1,1,1,1,210,14685,2.5,75,0,0,Typhoid,Ciprofloxacin (standard dose)
+1701,66,Female,1,1,1,0,1,264,7857,2.6,117,0,0,Typhoid,Ciprofloxacin (standard dose)
+1702,35,Female,1,1,0,1,0,218,6487,3.9,151,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1703,5,Female,1,0,1,0,0,130,14018,0.5,133,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1704,65,Female,1,0,1,1,1,95,9750,6.4,31,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1705,40,Male,1,1,1,1,0,98,11804,2.7,63,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1706,76,Female,1,1,1,0,0,347,3077,6.9,92,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1707,56,Female,0,1,1,0,0,332,3300,6.5,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1708,36,Male,1,1,1,1,0,137,12350,5.4,107,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1709,45,Male,1,0,1,0,1,170,12463,2.8,135,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1710,23,Male,1,1,0,1,0,52,8649,4.3,27,0,1,Malaria,Artesunate (adjust dose for renal function)
+1711,47,Male,1,1,1,0,1,365,9181,3.7,59,0,0,Typhoid,Ciprofloxacin (standard dose)
+1712,31,Female,1,1,1,1,0,276,10138,2.9,195,0,0,Typhoid,Ciprofloxacin (standard dose)
+1713,11,Female,1,1,1,0,0,128,4529,6.8,31,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1714,10,Male,1,0,0,0,0,194,5260,4.0,61,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1715,67,Male,1,0,1,0,1,291,2363,6.7,76,0,1,Typhoid,Ciprofloxacin (standard dose)
+1716,14,Male,0,1,0,0,1,81,2845,1.1,192,0,0,Typhoid,Ciprofloxacin (standard dose)
+1717,74,Female,1,1,1,0,0,312,5032,1.4,57,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1718,10,Female,0,1,1,0,1,260,3327,7.8,82,0,0,Typhoid,Azithromycin (pediatric dose)
+1719,76,Male,1,0,1,1,0,120,13354,4.8,138,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1720,1,Male,1,0,1,1,1,246,10583,4.2,123,0,0,Typhoid,Azithromycin (pediatric dose)
+1721,5,Female,1,1,1,1,1,107,5255,4.3,42,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1722,20,Male,1,1,1,0,1,161,7136,2.0,187,0,0,Typhoid,Ciprofloxacin (standard dose)
+1723,8,Male,1,1,1,1,1,97,9108,5.8,183,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1724,43,Female,1,0,1,0,0,234,12251,1.0,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1725,76,Male,0,1,1,1,0,376,5237,4.7,132,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1726,1,Female,1,0,1,0,0,214,12238,4.7,178,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1727,57,Male,1,0,1,0,0,264,14433,7.3,105,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1728,64,Male,1,1,1,0,1,380,11497,4.4,98,0,0,Typhoid,Ciprofloxacin (standard dose)
+1729,28,Female,1,0,1,1,0,379,7668,1.4,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1730,37,Female,1,0,1,0,1,170,8312,4.7,39,0,0,Typhoid,Ciprofloxacin (standard dose)
+1731,47,Male,0,1,1,1,0,262,13086,1.0,33,0,0,Typhoid,Ciprofloxacin (standard dose)
+1732,76,Female,1,1,0,0,0,360,12224,1.9,189,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1733,37,Male,1,1,1,1,1,90,10956,0.5,120,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1734,49,Male,1,1,1,1,0,338,7465,4.3,47,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1735,44,Female,1,0,1,0,1,217,2498,1.0,81,0,0,Typhoid,Ciprofloxacin (standard dose)
+1736,56,Male,1,0,1,0,0,83,13560,3.9,156,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1737,28,Male,1,1,0,1,1,367,8062,7.5,175,0,0,Typhoid,Ciprofloxacin (standard dose)
+1738,79,Female,1,1,1,1,0,324,4944,5.8,56,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1739,6,Female,1,1,1,0,0,246,9952,0.9,109,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1740,61,Male,1,0,1,1,1,240,7856,2.0,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+1741,20,Female,1,1,0,1,1,270,13996,5.5,49,0,0,Typhoid,Ciprofloxacin (standard dose)
+1742,78,Female,1,0,1,0,0,59,14405,7.2,131,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1743,2,Female,1,1,1,1,0,169,14652,0.6,174,0,0,Typhoid,Azithromycin (pediatric dose)
+1744,73,Female,1,1,0,0,0,172,9838,6.6,197,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1745,37,Male,1,1,1,0,0,296,8077,4.6,196,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1746,20,Male,1,1,1,1,1,270,2135,4.5,90,0,0,Typhoid,Ciprofloxacin (standard dose)
+1747,26,Male,1,1,1,0,1,310,11292,7.7,193,0,0,Typhoid,Ciprofloxacin (standard dose)
+1748,29,Female,1,1,0,0,0,107,12063,6.1,156,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1749,1,Female,1,1,0,1,0,364,6033,6.8,160,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1750,35,Female,0,0,1,1,1,177,8700,3.0,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+1751,70,Female,1,1,0,1,0,236,6113,4.6,69,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1752,59,Female,1,0,1,1,1,254,14204,5.0,112,0,0,Typhoid,Ciprofloxacin (standard dose)
+1753,69,Female,1,1,1,1,0,135,8546,2.8,198,0,1,Malaria,Artesunate (adjust dose for renal function)
+1754,33,Female,1,1,1,0,1,153,10396,4.7,122,0,0,Typhoid,Ciprofloxacin (standard dose)
+1755,51,Male,1,1,1,0,0,192,6594,2.1,63,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1756,78,Male,0,1,1,1,1,254,12563,1.4,127,0,0,Typhoid,Ciprofloxacin (standard dose)
+1757,12,Female,1,0,1,0,0,178,14882,3.2,195,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1758,20,Female,1,1,1,1,0,295,2561,6.0,148,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1759,53,Female,1,1,0,1,1,87,7400,7.4,84,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1760,43,Male,1,1,0,0,0,158,9333,3.8,100,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1761,50,Male,1,1,1,1,0,358,5314,5.2,150,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1762,29,Female,0,1,1,1,0,101,5960,1.1,157,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1763,57,Female,1,1,1,0,0,50,12718,7.3,168,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1764,39,Male,1,0,1,1,1,60,4211,4.7,53,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1765,56,Male,1,0,1,0,1,363,4371,6.3,145,0,0,Typhoid,Ciprofloxacin (standard dose)
+1766,43,Male,1,1,0,0,0,284,8974,6.4,199,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1767,50,Male,1,1,1,1,1,177,14927,2.3,24,0,0,Typhoid,Ciprofloxacin (standard dose)
+1768,23,Female,1,1,1,1,0,263,4681,4.4,17,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1769,44,Male,1,1,1,1,1,292,4806,7.7,60,0,0,Typhoid,Ciprofloxacin (standard dose)
+1770,38,Male,0,1,1,1,0,93,13961,1.0,164,0,0,Typhoid,Ciprofloxacin (standard dose)
+1771,23,Female,0,1,0,1,0,55,4255,5.6,81,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1772,45,Male,1,0,1,0,0,205,14602,7.7,111,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1773,52,Male,1,0,1,1,0,57,11092,2.6,33,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1774,50,Male,1,1,1,1,0,54,8382,6.9,76,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1775,8,Female,1,1,1,0,0,231,11942,7.5,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1776,1,Male,1,1,1,0,1,161,6899,6.1,71,0,0,Typhoid,Azithromycin (pediatric dose)
+1777,8,Female,0,1,1,1,0,322,13487,2.1,109,0,0,Typhoid,Azithromycin (pediatric dose)
+1778,29,Female,0,0,1,1,1,314,5159,2.9,121,0,0,Typhoid,Ciprofloxacin (standard dose)
+1779,5,Male,0,1,0,1,0,261,7656,0.6,102,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1780,47,Male,1,0,1,1,1,127,3452,6.7,155,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1781,34,Male,1,1,0,1,1,319,11435,6.8,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+1782,65,Male,1,1,1,1,1,203,4322,5.2,158,0,0,Typhoid,Ciprofloxacin (standard dose)
+1783,55,Female,0,1,1,1,1,270,11862,3.0,129,0,0,Typhoid,Ciprofloxacin (standard dose)
+1784,43,Male,1,1,1,0,1,396,12219,0.9,133,0,0,Typhoid,Ciprofloxacin (standard dose)
+1785,74,Male,1,0,1,1,0,74,9097,6.1,66,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1786,30,Male,1,1,1,1,1,257,3768,5.9,55,0,0,Typhoid,Ciprofloxacin (standard dose)
+1787,17,Female,0,1,1,1,0,52,8096,7.3,62,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1788,26,Male,1,1,1,1,0,264,7185,5.9,105,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1789,8,Male,1,1,1,0,0,161,13855,6.7,53,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1790,47,Female,1,1,1,0,1,241,12494,6.0,27,0,0,Typhoid,Ciprofloxacin (standard dose)
+1791,76,Female,1,1,1,0,0,96,3169,5.2,146,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1792,72,Male,1,0,1,0,0,270,6710,3.6,110,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1793,46,Male,1,1,1,0,0,236,12624,7.2,123,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1794,68,Male,1,0,1,1,1,99,8590,5.3,118,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1795,33,Male,1,1,1,0,0,246,2386,3.4,112,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1796,1,Male,1,1,0,0,0,265,4430,0.9,57,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1797,19,Female,1,1,1,1,0,270,13540,2.5,102,0,0,Typhoid,Ciprofloxacin (standard dose)
+1798,31,Female,1,1,1,1,1,139,3405,4.5,107,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1799,14,Male,1,1,1,0,1,281,2123,2.4,188,0,0,Typhoid,Ciprofloxacin (standard dose)
+1800,53,Male,0,0,1,1,1,372,5997,2.0,140,0,0,Typhoid,Ciprofloxacin (standard dose)
+1801,48,Female,0,1,1,1,1,307,7909,4.4,123,0,0,Typhoid,Ciprofloxacin (standard dose)
+1802,69,Male,1,1,1,0,0,202,13644,1.6,61,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1803,62,Male,1,1,1,0,1,305,5896,6.5,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+1804,66,Male,1,0,0,1,0,307,11816,4.0,195,0,0,Typhoid,Ciprofloxacin (standard dose)
+1805,64,Male,1,1,0,1,0,114,10066,4.7,167,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1806,70,Male,1,1,1,1,0,239,11373,1.4,55,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1807,63,Female,0,1,1,0,0,140,2727,2.8,17,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1808,73,Male,1,1,1,0,1,222,9039,3.5,135,0,0,Typhoid,Ciprofloxacin (standard dose)
+1809,33,Male,1,1,0,1,0,296,14076,6.5,91,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1810,41,Male,0,1,1,0,1,305,9715,6.2,109,0,0,Typhoid,Ciprofloxacin (standard dose)
+1811,48,Female,1,1,1,0,0,165,5670,2.0,27,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1812,13,Female,1,0,1,1,0,98,3141,5.0,119,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1813,73,Female,1,0,0,0,0,276,12567,2.2,32,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1814,77,Female,1,1,0,1,1,118,6031,7.9,51,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1815,31,Male,1,0,1,1,1,175,10550,7.6,185,0,0,Typhoid,Ciprofloxacin (standard dose)
+1816,75,Female,1,1,0,0,0,262,5742,4.6,176,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1817,68,Male,0,1,1,1,0,102,4844,5.7,69,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1818,4,Male,1,0,1,0,0,161,14730,6.5,66,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1819,19,Female,1,1,0,1,1,208,4211,5.9,50,0,0,Typhoid,Ciprofloxacin (standard dose)
+1820,70,Female,1,1,0,0,1,289,2972,5.7,196,0,0,Typhoid,Ciprofloxacin (standard dose)
+1821,13,Female,1,1,1,0,0,199,2360,7.7,128,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1822,23,Female,1,1,0,1,1,188,4632,4.9,66,0,0,Typhoid,Ciprofloxacin (standard dose)
+1823,75,Female,1,1,1,0,0,162,5190,5.2,33,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1824,1,Male,0,1,1,1,0,192,6948,6.8,154,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1825,54,Female,1,1,1,0,1,187,3624,5.5,106,0,1,Typhoid,Ciprofloxacin (standard dose)
+1826,71,Female,1,1,1,0,0,353,14120,5.9,153,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1827,15,Female,1,0,0,1,0,80,3756,2.1,62,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1828,65,Male,1,0,1,0,0,342,9818,3.2,115,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1829,76,Female,1,1,1,0,0,157,7119,1.4,113,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1830,71,Male,1,0,1,1,1,333,8026,4.2,158,0,1,Typhoid,Ciprofloxacin (standard dose)
+1831,15,Female,1,0,1,1,1,208,10432,3.8,61,0,0,Typhoid,Ciprofloxacin (standard dose)
+1832,21,Female,1,1,1,1,1,375,14953,8.0,81,0,0,Typhoid,Ciprofloxacin (standard dose)
+1833,19,Male,1,0,1,1,0,63,8975,5.0,45,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1834,60,Female,1,1,0,0,0,171,2975,6.4,90,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1835,33,Male,1,1,1,1,0,264,6318,2.9,22,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1836,49,Male,1,1,1,0,0,321,7923,6.7,58,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1837,35,Male,1,1,1,1,1,74,4313,5.0,192,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1838,44,Female,1,0,0,0,1,371,11497,5.7,49,0,1,Typhoid,Ciprofloxacin (standard dose)
+1839,11,Female,1,1,1,1,0,343,2787,2.6,197,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1840,72,Female,1,1,1,1,1,218,4428,4.5,28,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1841,78,Male,1,1,0,1,1,152,10747,5.2,124,0,0,Typhoid,Ciprofloxacin (standard dose)
+1842,74,Female,1,1,1,1,0,89,12301,4.8,18,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1843,66,Male,1,1,1,1,1,284,8664,7.3,159,0,0,Typhoid,Ciprofloxacin (standard dose)
+1844,46,Female,1,1,1,1,0,369,12841,7.2,126,0,0,Typhoid,Ciprofloxacin (standard dose)
+1845,9,Male,0,0,0,0,0,138,11751,7.8,83,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1846,3,Male,1,1,1,0,0,149,14427,5.4,166,1,0,Malaria,Artemether-Lumefantrine (safe in pregnancy)
+1847,26,Male,1,1,1,0,0,193,9483,7.8,63,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1848,72,Female,1,0,1,0,0,131,3363,6.7,69,0,1,Malaria,Artesunate (adjust dose for renal function)
+1849,48,Male,1,1,1,1,0,126,5959,2.4,165,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1850,66,Male,1,0,1,1,0,108,10781,3.6,95,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1851,70,Male,1,1,1,1,1,278,3749,2.1,154,0,0,Typhoid,Ciprofloxacin (standard dose)
+1852,28,Male,1,1,1,1,1,140,8671,0.3,153,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1853,26,Male,1,0,1,1,1,50,2540,1.7,129,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1854,25,Male,1,1,1,0,0,318,9634,0.3,89,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1855,12,Female,1,0,1,0,0,335,12614,5.8,112,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1856,5,Female,1,1,1,0,0,246,10482,3.6,141,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1857,48,Male,1,0,1,0,0,323,12282,2.7,125,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1858,37,Female,1,1,1,1,0,127,5935,6.2,115,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1859,79,Female,1,1,0,1,1,190,5958,6.7,128,0,0,Typhoid,Ciprofloxacin (standard dose)
+1860,44,Male,1,1,1,1,1,337,5859,7.8,43,0,0,Typhoid,Ciprofloxacin (standard dose)
+1861,15,Male,1,1,1,1,1,120,10050,5.2,76,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1862,43,Male,1,1,1,1,0,99,11447,3.9,67,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1863,48,Female,1,1,0,0,0,129,7331,2.7,131,0,1,Malaria,Artesunate (adjust dose for renal function)
+1864,70,Male,1,1,1,1,1,284,10199,2.0,190,0,1,Typhoid,Ciprofloxacin (standard dose)
+1865,46,Female,1,1,1,0,0,336,3657,1.9,105,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1866,43,Male,1,1,0,0,0,356,14770,3.5,120,0,1,Other_Febrile_Illness,Further testing required - symptomatic management
+1867,21,Female,1,0,1,0,0,204,8185,7.9,100,1,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1868,23,Male,1,1,1,0,0,109,6428,0.3,142,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1869,47,Male,1,0,1,0,0,82,11448,1.8,114,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1870,15,Female,1,1,0,0,1,176,9237,1.8,190,0,0,Typhoid,Ciprofloxacin (standard dose)
+1871,25,Female,1,1,1,1,1,270,14142,5.8,108,0,0,Typhoid,Ciprofloxacin (standard dose)
+1872,36,Female,1,1,1,1,0,249,3039,3.0,199,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1873,75,Female,1,0,1,0,0,175,4116,3.8,90,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1874,51,Female,1,0,1,0,1,90,10876,1.4,17,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1875,15,Female,1,1,1,1,0,324,6018,3.4,95,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1876,68,Male,0,1,0,0,0,346,11989,1.1,119,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1877,21,Female,1,1,1,1,0,134,9546,4.4,46,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1878,13,Male,1,1,1,1,0,138,3824,1.1,22,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1879,19,Male,1,1,0,0,1,91,5534,6.4,101,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1880,34,Female,1,1,1,0,1,169,8670,4.7,44,0,0,Typhoid,Ciprofloxacin (standard dose)
+1881,78,Male,1,0,0,0,0,328,10254,5.9,157,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1882,68,Female,1,1,1,0,0,82,10452,3.5,88,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1883,52,Female,1,0,1,0,0,325,5571,3.2,197,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1884,27,Male,1,1,0,1,0,202,5192,1.1,137,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1885,29,Male,1,0,1,0,1,139,6953,4.3,135,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1886,28,Female,1,1,1,1,1,153,11680,4.3,52,0,0,Typhoid,Ciprofloxacin (standard dose)
+1887,35,Female,1,0,1,1,0,61,11322,3.9,157,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1888,8,Male,1,0,0,0,1,209,6275,6.0,172,0,0,Typhoid,Azithromycin (pediatric dose)
+1889,16,Male,1,1,1,0,1,245,2354,6.7,188,0,0,Typhoid,Ciprofloxacin (standard dose)
+1890,36,Male,1,0,1,0,1,356,7029,6.1,168,0,1,Typhoid,Ciprofloxacin (standard dose)
+1891,30,Male,1,0,1,0,0,311,4774,1.4,129,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1892,18,Female,1,1,1,1,0,140,2588,5.1,123,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1893,2,Female,0,0,1,0,1,246,2604,0.9,92,0,0,Typhoid,Azithromycin (pediatric dose)
+1894,49,Female,1,0,0,1,0,118,12420,5.6,50,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1895,77,Female,1,1,1,0,1,269,10365,3.2,104,0,0,Typhoid,Ciprofloxacin (standard dose)
+1896,4,Male,1,1,0,0,1,263,2353,1.3,173,0,0,Typhoid,Azithromycin (pediatric dose)
+1897,75,Male,0,1,1,1,1,195,13482,6.9,54,0,0,Typhoid,Ciprofloxacin (standard dose)
+1898,7,Female,1,1,1,1,0,282,7434,5.0,88,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1899,74,Female,1,1,1,0,1,283,2433,3.0,60,0,0,Typhoid,Ciprofloxacin (standard dose)
+1900,39,Female,1,0,0,0,0,263,13144,0.5,121,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1901,13,Female,1,1,1,1,1,110,10450,4.4,184,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1902,31,Female,0,1,1,0,0,127,2867,7.4,160,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1903,71,Female,1,1,1,0,0,144,12798,4.9,114,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1904,63,Female,1,1,1,1,1,379,13837,7.8,178,0,0,Typhoid,Ciprofloxacin (standard dose)
+1905,56,Female,1,0,1,0,0,265,10787,1.4,192,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1906,42,Female,1,1,1,1,0,262,7764,4.7,75,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1907,61,Male,1,1,1,1,1,353,2393,6.4,182,0,0,Typhoid,Ciprofloxacin (standard dose)
+1908,42,Female,1,1,1,1,0,249,14623,4.3,17,0,0,Typhoid,Ciprofloxacin (standard dose)
+1909,56,Male,0,0,1,1,1,80,12302,1.0,96,0,0,Typhoid,Ciprofloxacin (standard dose)
+1910,36,Male,1,0,1,1,0,339,14056,4.8,21,0,0,Typhoid,Ciprofloxacin (standard dose)
+1911,68,Female,1,0,1,1,1,392,14331,5.0,45,0,0,Typhoid,Ciprofloxacin (standard dose)
+1912,7,Female,1,1,0,1,1,184,12392,5.9,79,0,0,Typhoid,Azithromycin (pediatric dose)
+1913,54,Male,1,0,1,0,0,132,14189,6.2,109,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1914,1,Male,1,0,1,0,0,96,14045,6.2,78,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1915,44,Female,1,1,0,1,0,255,5754,5.4,91,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1916,45,Male,1,0,1,1,0,126,6370,2.0,17,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1917,47,Female,1,1,1,0,0,308,13621,3.4,107,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1918,13,Female,1,1,1,1,1,141,6521,6.3,49,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1919,22,Female,1,1,1,0,0,149,9699,7.6,29,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1920,21,Male,1,1,1,1,0,244,6578,0.9,35,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1921,9,Male,1,1,0,1,1,241,10405,4.4,76,0,0,Typhoid,Azithromycin (pediatric dose)
+1922,26,Female,1,1,1,1,0,117,4126,2.7,97,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1923,9,Male,1,0,1,0,0,291,10330,2.0,170,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1924,15,Male,1,0,1,1,0,139,6193,4.2,18,0,1,Malaria,Artesunate (adjust dose for renal function)
+1925,10,Male,1,0,1,0,0,394,5960,5.0,155,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1926,42,Male,1,1,0,0,1,59,2663,0.4,193,0,1,Co-infection,ACT + Ceftriaxone combination therapy
+1927,72,Male,1,1,1,0,1,313,4832,6.3,190,0,0,Typhoid,Ciprofloxacin (standard dose)
+1928,24,Male,0,1,1,1,0,317,11265,6.6,181,0,0,Typhoid,Ciprofloxacin (standard dose)
+1929,49,Male,0,1,1,0,0,369,6574,7.7,81,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1930,26,Female,1,0,1,0,0,167,8371,1.7,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1931,37,Male,1,1,1,1,0,299,14214,4.9,72,0,0,Typhoid,Ciprofloxacin (standard dose)
+1932,68,Male,1,1,1,1,1,108,9624,3.6,144,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1933,50,Male,1,0,1,1,0,244,8292,2.9,39,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1934,24,Male,1,1,1,1,0,99,7177,4.7,25,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1935,19,Male,1,0,1,0,0,345,10353,6.3,15,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1936,60,Male,0,1,1,1,1,146,9006,0.5,62,0,1,Typhoid,Ciprofloxacin (standard dose)
+1937,39,Male,1,1,1,1,1,176,11692,7.8,127,0,1,Typhoid,Ciprofloxacin (standard dose)
+1938,74,Male,1,0,1,0,1,295,5178,6.5,190,0,1,Typhoid,Ciprofloxacin (standard dose)
+1939,18,Female,1,1,0,0,1,136,7546,6.1,152,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1940,19,Male,1,1,1,0,0,126,6490,6.2,95,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1941,36,Male,0,1,0,0,0,253,6896,3.3,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1942,74,Male,1,1,1,1,0,195,2185,6.1,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1943,55,Male,1,0,1,1,1,198,6653,3.3,128,0,1,Typhoid,Ciprofloxacin (standard dose)
+1944,69,Female,1,1,1,1,1,160,3980,7.2,33,0,0,Typhoid,Ciprofloxacin (standard dose)
+1945,47,Female,1,1,1,1,0,178,6541,1.7,124,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1946,49,Female,1,1,0,0,1,302,9808,2.6,195,0,0,Typhoid,Ciprofloxacin (standard dose)
+1947,33,Female,1,0,1,1,1,215,14180,4.5,48,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1948,21,Female,1,1,1,0,1,346,2829,2.8,46,0,0,Typhoid,Ciprofloxacin (standard dose)
+1949,22,Female,1,1,1,1,0,186,5519,3.6,90,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1950,48,Female,1,0,0,0,1,328,10008,4.1,140,0,0,Typhoid,Ciprofloxacin (standard dose)
+1951,37,Female,1,1,1,1,0,383,13703,6.9,148,0,0,Typhoid,Ciprofloxacin (standard dose)
+1952,15,Female,1,0,1,0,1,60,13520,4.3,155,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1953,35,Female,0,1,1,0,1,120,13540,3.1,100,1,0,Co-infection,ACT + Ceftriaxone combination therapy
+1954,71,Female,1,0,1,0,0,208,7909,2.2,89,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1955,32,Female,1,1,1,1,1,265,12677,3.4,149,0,0,Typhoid,Ciprofloxacin (standard dose)
+1956,11,Female,1,1,1,1,1,75,14803,4.3,59,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1957,10,Female,1,1,1,0,0,335,3225,6.0,187,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1958,73,Female,1,1,1,1,0,211,7774,1.2,79,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1959,78,Female,1,1,1,1,0,151,4844,2.0,108,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1960,77,Male,1,1,1,1,1,118,9347,3.2,33,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1961,57,Female,1,0,1,1,1,182,4733,3.1,133,0,0,Typhoid,Ciprofloxacin (standard dose)
+1962,25,Male,1,0,1,0,0,238,6420,3.3,61,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1963,2,Female,1,1,1,0,0,260,5996,6.4,60,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1964,64,Female,1,0,1,1,0,292,12862,2.8,43,0,0,Typhoid,Ciprofloxacin (standard dose)
+1965,35,Male,1,1,0,1,0,215,14974,4.2,114,0,0,Typhoid,Ciprofloxacin (standard dose)
+1966,7,Female,1,1,1,1,0,110,11690,5.1,79,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1967,18,Male,1,0,0,1,0,328,3688,2.1,165,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1968,67,Male,1,1,1,0,0,162,4447,5.8,142,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1969,42,Male,1,1,0,1,0,79,2867,4.5,65,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1970,39,Female,1,1,1,0,1,372,14504,3.7,36,0,0,Typhoid,Ciprofloxacin (standard dose)
+1971,41,Female,1,1,1,1,1,210,8952,6.5,124,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1972,75,Female,1,1,1,0,1,283,13200,2.2,85,0,0,Typhoid,Ciprofloxacin (standard dose)
+1973,24,Male,1,0,1,1,1,388,13716,7.1,47,0,0,Typhoid,Ciprofloxacin (standard dose)
+1974,60,Male,1,1,1,1,0,219,8084,4.6,141,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1975,46,Female,1,1,1,0,0,367,12204,5.0,123,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1976,19,Female,1,1,1,0,0,235,10431,7.0,114,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1977,68,Female,1,0,1,1,1,106,7305,6.6,58,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1978,42,Female,1,0,1,1,1,289,10239,4.9,21,0,1,Typhoid,Ciprofloxacin (standard dose)
+1979,32,Female,1,1,1,0,1,306,6049,6.1,142,0,0,Typhoid,Ciprofloxacin (standard dose)
+1980,39,Male,1,1,1,1,1,250,5457,3.6,105,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1981,36,Male,1,1,0,1,1,374,13471,4.5,144,0,0,Typhoid,Ciprofloxacin (standard dose)
+1982,36,Male,1,1,1,0,0,364,5228,0.8,31,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1983,3,Female,1,1,1,0,0,351,3248,1.0,79,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1984,73,Male,1,1,1,1,0,155,3167,6.7,124,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1985,8,Male,1,0,1,1,0,339,5490,0.8,44,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1986,70,Male,1,0,1,1,1,150,3897,1.6,106,0,0,Typhoid,Ciprofloxacin (standard dose)
+1987,41,Male,1,0,1,1,0,146,13728,6.4,168,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1988,68,Male,1,1,1,0,0,202,4179,0.3,177,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1989,13,Female,1,1,1,0,0,78,14912,2.5,89,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1990,49,Male,1,1,1,0,0,202,7955,4.8,170,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
+1991,60,Female,1,1,1,0,0,122,12162,4.9,167,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1992,2,Female,1,1,1,1,0,303,14888,6.3,119,0,0,Typhoid,Azithromycin (pediatric dose)
+1993,60,Female,1,1,0,1,0,53,4720,4.2,45,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1994,5,Female,1,1,1,0,1,286,12573,4.2,196,1,0,Typhoid,Ceftriaxone (safe in pregnancy)
+1995,44,Female,1,0,1,0,0,87,3943,5.9,111,0,0,Malaria,Artemether-Lumefantrine (standard dose)
+1996,27,Male,1,0,1,1,1,69,13338,4.1,65,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1997,32,Male,1,1,1,1,1,162,7912,5.0,72,0,0,Typhoid,Ciprofloxacin (standard dose)
+1998,21,Female,1,1,1,1,1,72,13675,7.2,48,0,0,Co-infection,ACT + Ceftriaxone combination therapy
+1999,8,Female,1,1,1,1,1,185,9686,3.4,35,0,0,Typhoid,Azithromycin (pediatric dose)
+2000,72,Female,1,1,1,1,0,297,5696,3.3,198,0,0,Other_Febrile_Illness,Further testing required - symptomatic management
